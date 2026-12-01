@@ -1,0 +1,12 @@
+{
+  "name": "dsa-notes",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js --serve",
+    "start": "node build.js --serve",
+    "lan": "node build.js --serve --lan",
+    "watch": "node build.js --watch"
+  }
+}
