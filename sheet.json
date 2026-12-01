@@ -1,0 +1,4012 @@
+{
+  "title": "Strivers A2Z DSA Sheet",
+  "creator": "Striver (TakeUForward)",
+  "sections": [
+    {
+      "topic": "Step 1 : Learn the basics",
+      "subTopic": "Lec 1 : Things to Know in C++/Java/Python or any language",
+      "problems": [
+        {
+          "id": "66e776528a15c1adcdf78b15",
+          "title": "User Input / Output",
+          "url": "https://takeuforward.org/plus/dsa/problems/input-output",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/EAR7De6Goz4?t=250"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b19",
+          "title": "Data Types",
+          "url": "https://takeuforward.org/data-structure/data-types",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/EAR7De6Goz4?t=755"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b1d",
+          "title": "If Else statements",
+          "url": "https://takeuforward.org/plus/dsa/problems/if-elseif",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/EAR7De6Goz4?t=1259"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b21",
+          "title": "Switch Statement",
+          "url": "https://takeuforward.org/plus/dsa/problems/switch-case",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/EAR7De6Goz4"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b25",
+          "title": "For loops",
+          "url": "https://takeuforward.org/for-loop/understanding-for-loop/",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/EAR7De6Goz4?t=3096"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b29",
+          "title": "While loops",
+          "url": "https://takeuforward.org/while-loop/while-loops-in-programming/",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/EAR7De6Goz4?t=3459"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b2d",
+          "title": "Functions (Pass by Reference and Value)",
+          "url": "https://www.hackerrank.com/challenges/c-tutorial-functions/problem?isFullScreen=true",
+          "platform": "hackerrank",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/EAR7De6Goz4?t=3677"
+        },
+        {
+          "id": "686bb2be51477d7abf77af6e",
+          "title": "What are arrays, strings?",
+          "url": "https://takeuforward.org/plus/dsa/problems/cpp",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "686bb31051477d7abf77af6f",
+          "title": "Time Complexity [Learn Basics, and then analyse in next Steps]",
+          "url": "https://takeuforward.org/time-complexity/time-and-space-complexity-strivers-a2z-dsa-course/",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 1 : Learn the basics",
+      "subTopic": "Lec 2 : Build-up Logical Thinking",
+      "problems": [
+        {
+          "id": "686bb1fa51477d7abf77af6d",
+          "title": "Patterns",
+          "url": "https://takeuforward.org/strivers-a2z-dsa-course/must-do-pattern-problems-before-starting-dsa/",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 1 : Learn the basics",
+      "subTopic": "Lec 3 : Learn STL/Java-Collections or similar thing in your language",
+      "problems": [
+        {
+          "id": "686bb07751477d7abf77af6b",
+          "title": "C++ STL",
+          "url": "https://takeuforward.org/c/c-stl-tutorial-most-frequent-used-stl-containers/",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "686bb3f951477d7abf77af70",
+          "title": "Java Collections",
+          "url": "#",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 1 : Learn the basics",
+      "subTopic": "Lec 4 : Know Basic Maths",
+      "problems": [
+        {
+          "id": "66e776528a15c1adcdf78b31",
+          "title": "Count Digits",
+          "url": "https://takeuforward.org/plus/dsa/problems/count-all-digits-of-a-number",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/1xNbjMdbjug"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b35",
+          "title": "Reverse a Number",
+          "url": "https://leetcode.com/problems/reverse-integer",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/1xNbjMdbjug?t=930"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b39",
+          "title": "Check Palindrome",
+          "url": "https://leetcode.com/problems/palindrome-number",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/1xNbjMdbjug?t=1230"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b3d",
+          "title": "GCD Or HCF",
+          "url": "https://takeuforward.org/plus/dsa/problems/gcd-of-two-numbers",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/1xNbjMdbjug?t=2684"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b41",
+          "title": "Armstrong Numbers",
+          "url": "https://leetcode.com/problems/armstrong-number",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/1xNbjMdbjug?t=1418"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b45",
+          "title": "Print all Divisors",
+          "url": "https://takeuforward.org/plus/dsa/problems/divisors-of-a-number",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/1xNbjMdbjug?t=1580"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b49",
+          "title": "Check for Prime",
+          "url": "https://takeuforward.org/plus/dsa/problems/check-for-prime-number",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/1xNbjMdbjug?t=2381"
+        }
+      ]
+    },
+    {
+      "topic": "Step 1 : Learn the basics",
+      "subTopic": "Lec 5 : Learn Basic Recursion",
+      "problems": [
+        {
+          "id": "66e776528a15c1adcdf78b4d",
+          "title": "Understand recursion by print something N times",
+          "url": "https://takeuforward.org/plus/dsa/problems/print-1-to-n-using-recursion",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://www.youtube.com/watch?v=yVdKa8dnKiE&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b51",
+          "title": "Print name N times using recursion",
+          "url": "https://takeuforward.org/recursion/print-name-n-times-using-recursion/",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://www.youtube.com/watch?v=un6PLygfXrA&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=2"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b55",
+          "title": "Print 1 to N using recursion",
+          "url": "https://takeuforward.org/recursion/introduction-to-recursion-understand-recursion-by-printing-something-n-times/",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://www.youtube.com/watch?v=un6PLygfXrA&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=2"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b59",
+          "title": "Print N to 1 using recursion",
+          "url": "https://takeuforward.org/plus/dsa/problems/print-n-to-1-using-recursion",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://www.youtube.com/watch?v=un6PLygfXrA&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=2"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b5d",
+          "title": "Sum of first N numbers",
+          "url": "https://takeuforward.org/plus/dsa/problems/sum-of-first-n-numbers",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://www.youtube.com/watch?v=69ZCDFy-OUo&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=3"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b61",
+          "title": "Factorial of N numbers",
+          "url": "https://takeuforward.org/plus/dsa/problems/factorial-of-a-given-number",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://www.youtube.com/watch?v=69ZCDFy-OUo&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=3"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b65",
+          "title": "Reverse an array",
+          "url": "https://leetcode.com/problems/reverse-string",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://www.youtube.com/watch?v=twuC1F6gLI8&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=4"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b69",
+          "title": "Check if a string is palindrome or not",
+          "url": "https://leetcode.com/problems/valid-palindrome",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://www.youtube.com/watch?v=twuC1F6gLI8&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=4"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b6d",
+          "title": "Fibonacci Number",
+          "url": "https://leetcode.com/problems/fibonacci-number",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://www.youtube.com/watch?v=kvRjNm4rVBE&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=5"
+        }
+      ]
+    },
+    {
+      "topic": "Step 1 : Learn the basics",
+      "subTopic": "Lec 6 : Learn Basic Hashing",
+      "problems": [
+        {
+          "id": "66e776528a15c1adcdf78b71",
+          "title": "Counting frequencies of array elements",
+          "url": "https://takeuforward.org/plus/dsa/problems/counting-frequencies-of-array-elements",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776528a15c1adcdf78b75",
+          "title": "Find the highest/lowest frequency element",
+          "url": "https://leetcode.com/problems/frequency-of-the-most-frequent-element",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "686bae0251477d7abf77af6a",
+          "title": "Hashing Theory",
+          "url": "https://takeuforward.org/hashing/hashing-maps-time-complexity-collisions-division-rule-of-hashing-strivers-a2z-dsa-course/",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 2 : Learn Important Sorting Techniques",
+      "subTopic": "Lec 1 : Sorting-I",
+      "problems": [
+        {
+          "id": "66e776528a15c1adcdf78b79",
+          "title": "Selection Sort",
+          "url": "https://takeuforward.org/plus/dsa/problems/selection-sort",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/HGk_ypEuS24?t=167"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b7d",
+          "title": "Bubble Sort",
+          "url": "https://takeuforward.org/plus/dsa/problems/bubble-sort",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/HGk_ypEuS24?t=1061"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b81",
+          "title": "Insertion Sort",
+          "url": "https://takeuforward.org/plus/dsa/problems/recursive-insertion-sort",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/HGk_ypEuS24?t=1900"
+        }
+      ]
+    },
+    {
+      "topic": "Step 2 : Learn Important Sorting Techniques",
+      "subTopic": "Lec 2 : Sorting-II",
+      "problems": [
+        {
+          "id": "66e776528a15c1adcdf78b85",
+          "title": "Merge Sort",
+          "url": "https://takeuforward.org/plus/dsa/problems/merge-sorting",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/ogjf7ORKfd8"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b89",
+          "title": "Recursive Bubble Sort",
+          "url": "https://takeuforward.org/plus/dsa/problems/recursive-bubble-sort",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776528a15c1adcdf78b8d",
+          "title": "Recursive Insertion Sort",
+          "url": "https://takeuforward.org/plus/dsa/problems/recursive-insertion-sort",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776528a15c1adcdf78b91",
+          "title": "Quick Sort",
+          "url": "https://takeuforward.org/plus/dsa/problems/quick-sorting",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/WIrA4YexLRQ"
+        }
+      ]
+    },
+    {
+      "topic": "Step 3 : Solve Problems on Arrays [Easy -> Medium -> Hard]",
+      "subTopic": "Lec 1 : Easy",
+      "problems": [
+        {
+          "id": "66e776528a15c1adcdf78b95",
+          "title": "Largest Element in an Array",
+          "url": "https://takeuforward.org/plus/dsa/problems/largest-element",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/37E9ckMDdTk?t=526"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b99",
+          "title": "Second Largest Element in an Array without sorting",
+          "url": "https://takeuforward.org/plus/dsa/problems/second-largest-element",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/37E9ckMDdTk?t=810"
+        },
+        {
+          "id": "66e776528a15c1adcdf78b9d",
+          "title": "Check if the array is sorted",
+          "url": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/37E9ckMDdTk?t=17224"
+        },
+        {
+          "id": "66e776528a15c1adcdf78ba1",
+          "title": "Remove duplicates from Sorted array",
+          "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/37E9ckMDdTk?t=1887"
+        },
+        {
+          "id": "66e776528a15c1adcdf78ba5",
+          "title": "Left Rotate an array by one place",
+          "url": "https://leetcode.com/problems/rotate-array",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/wvcQg43_V8U?t=61"
+        },
+        {
+          "id": "66e776528a15c1adcdf78ba9",
+          "title": "Left rotate an array by D places",
+          "url": "https://leetcode.com/problems/rotate-array",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/wvcQg43_V8U?t=485"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bad",
+          "title": "Move Zeros to end",
+          "url": "https://leetcode.com/problems/move-zeroes",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/wvcQg43_V8U?t=1633"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bb1",
+          "title": "Linear Search",
+          "url": "https://takeuforward.org/plus/dsa/problems/linear-search",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/wvcQg43_V8U?t=2465"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bb5",
+          "title": "Find the Union",
+          "url": "https://takeuforward.org/plus/dsa/problems/union-of-two-sorted-arrays",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/wvcQg43_V8U?t=2584"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bb9",
+          "title": "Find missing number in an array",
+          "url": "https://leetcode.com/problems/missing-number",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/bYWLJb3vCWY?t=57"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bbd",
+          "title": "Maximum Consecutive Ones",
+          "url": "https://leetcode.com/problems/max-consecutive-ones",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/bYWLJb3vCWY?t=1124"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bc1",
+          "title": "Find the number that appears once, and other numbers twice.",
+          "url": "https://leetcode.com/problems/single-number",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/bYWLJb3vCWY?t=1369"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bc5",
+          "title": "Longest subarray with given sum K(positives)",
+          "url": "https://takeuforward.org/plus/dsa/problems/longest-subarray-with-sum-k",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=frf7qxiN2qU&feature=youtu.be"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bc9",
+          "title": "Longest subarray with sum K (Positives + Negatives)",
+          "url": "https://takeuforward.org/plus/dsa/problems/longest-subarray-with-sum-k",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=frf7qxiN2qU"
+        }
+      ]
+    },
+    {
+      "topic": "Step 3 : Solve Problems on Arrays [Easy -> Medium -> Hard]",
+      "subTopic": "Lec 2 : Medium",
+      "problems": [
+        {
+          "id": "66e776528a15c1adcdf78bcd",
+          "title": "2Sum Problem",
+          "url": "https://leetcode.com/problems/two-sum",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/UXDSeD9mN-k"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bd1",
+          "title": "Sort an array of 0's 1's and 2's",
+          "url": "https://leetcode.com/problems/sort-colors",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/tp8JIuCXBaU"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bd5",
+          "title": "Majority Element (>n/2 times)",
+          "url": "https://leetcode.com/problems/majority-element",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/nP_ns3uSh80"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bd9",
+          "title": "Kadane's Algorithm, maximum subarray sum",
+          "url": "https://leetcode.com/problems/maximum-subarray",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=w_KEocd__20&list=PLgUwDviBIf0rPG3Ictpu74YWBQ1CaBkm2&index=5"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bdd",
+          "title": "Print subarray with maximum subarray sum (extended version of above problem)",
+          "url": "https://takeuforward.org/plus/dsa/problems/kadane's-algorithm",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/AHZpyENo7k4"
+        },
+        {
+          "id": "66e776528a15c1adcdf78be1",
+          "title": "Stock Buy and Sell",
+          "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/excAOvwF_Wk"
+        },
+        {
+          "id": "66e776528a15c1adcdf78be5",
+          "title": "Rearrange the array in alternating positive and negative items",
+          "url": "https://leetcode.com/problems/rearrange-array-elements-by-sign",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/h4aBagy4Uok"
+        },
+        {
+          "id": "66e776528a15c1adcdf78be9",
+          "title": "Next Permutation",
+          "url": "https://leetcode.com/problems/next-permutation",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/JDOXKqF60RQ"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bed",
+          "title": "Leaders in an Array problem",
+          "url": "https://takeuforward.org/plus/dsa/problems/leaders-in-an-array",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/cHrH9CQ8pmY"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bf1",
+          "title": "Longest Consecutive Sequence in an Array",
+          "url": "https://leetcode.com/problems/longest-consecutive-sequence",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/oO5uLE7EUlM"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bf5",
+          "title": "Set Matrix Zeros",
+          "url": "https://leetcode.com/problems/set-matrix-zeroes",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/N0MgLvceX7M"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bf9",
+          "title": "Rotate Matrix by 90 degrees",
+          "url": "https://leetcode.com/problems/rotate-image",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/Z0R2u6gd3GU"
+        },
+        {
+          "id": "66e776528a15c1adcdf78bfd",
+          "title": "Print the matrix in spiral manner",
+          "url": "https://leetcode.com/problems/spiral-matrix",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/3Zv-s9UUrFM"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c01",
+          "title": "Count subarrays with given sum",
+          "url": "https://leetcode.com/problems/subarray-sum-equals-k",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=xvNwoz-ufXA&list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz&index=32"
+        }
+      ]
+    },
+    {
+      "topic": "Step 3 : Solve Problems on Arrays [Easy -> Medium -> Hard]",
+      "subTopic": "Lec 3 : Hard",
+      "problems": [
+        {
+          "id": "66e776528a15c1adcdf78c05",
+          "title": "Pascal's Triangle",
+          "url": "https://leetcode.com/problems/pascals-triangle",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/bR7mQgwQ_o8"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c09",
+          "title": "Majority Element (n/3 times)",
+          "url": "https://leetcode.com/problems/majority-element-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/vwZj1K0e9U8"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c0d",
+          "title": "3-Sum Problem",
+          "url": "https://leetcode.com/problems/3sum",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/DhFh8Kw7ymk"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c11",
+          "title": "4-Sum Problem",
+          "url": "https://leetcode.com/problems/4sum",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/eD95WRfh81c"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c15",
+          "title": "Largest Subarray with 0 Sum",
+          "url": "https://takeuforward.org/plus/dsa/problems/largest-subarray-with-sum-0",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=xmguZ6GbatA&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=23"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c19",
+          "title": "Count number of subarrays with given xor K",
+          "url": "https://www.interviewbit.com/problems/subarray-with-given-xor",
+          "platform": "interviewbit",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/eZr-6p0B7ME"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c1d",
+          "title": "Merge Overlapping Subintervals",
+          "url": "https://leetcode.com/problems/merge-intervals",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/IexN60k62jo"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c21",
+          "title": "Merge two sorted arrays without extra space",
+          "url": "https://leetcode.com/problems/merge-sorted-array",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/n7uwj04E0I4"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c25",
+          "title": "Find the repeating and missing number",
+          "url": "https://takeuforward.org/plus/dsa/problems/find-the-repeating-and-missing-number",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/2D0D8HE6uak"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c29",
+          "title": "Count Inversions",
+          "url": "https://takeuforward.org/plus/dsa/problems/count-inversions",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/AseUmwVNaoY"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c2d",
+          "title": "Reverse Pairs",
+          "url": "https://leetcode.com/problems/reverse-pairs",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/0e4bZaP3MDI"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c31",
+          "title": "Maximum Product Subarray",
+          "url": "https://leetcode.com/problems/maximum-product-subarray",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/hnswaLJvr6g"
+        }
+      ]
+    },
+    {
+      "topic": "Step 4 : Binary Search [1D, 2D Arrays, Search Space]",
+      "subTopic": "Lec 1 : BS on 1D Arrays",
+      "problems": [
+        {
+          "id": "66e776528a15c1adcdf78c35",
+          "title": "Binary Search to find X in sorted array",
+          "url": "https://leetcode.com/problems/binary-search",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/MHf6awe89xw"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c39",
+          "title": "Implement Lower Bound",
+          "url": "https://takeuforward.org/plus/dsa/problems/lower-bound-",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/6zhGS79oQ4k"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c3d",
+          "title": "Implement Upper Bound",
+          "url": "https://takeuforward.org/plus/dsa/problems/upper-bound",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/6zhGS79oQ4k"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c41",
+          "title": "Search Insert Position",
+          "url": "https://leetcode.com/problems/search-insert-position",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/6zhGS79oQ4k"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c45",
+          "title": "Floor/Ceil in Sorted Array",
+          "url": "https://takeuforward.org/plus/dsa/problems/floor-and-ceil-in-sorted-array",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=6zhGS79oQ4k&list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF&index=3"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c49",
+          "title": "Find the first or last occurrence of a given number in a sorted array",
+          "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/hjR1IYVx9lY"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c4d",
+          "title": "Count occurrences of a number in a sorted array with duplicates",
+          "url": "https://takeuforward.org/plus/dsa/problems/count-occurrences-in-a-sorted-array",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/hjR1IYVx9lY"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c51",
+          "title": "Search in Rotated Sorted Array I",
+          "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/5qGrJbHhqFs"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c55",
+          "title": "Search in Rotated Sorted Array II",
+          "url": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/w2G2W8l__pc"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c59",
+          "title": "Find minimum in Rotated Sorted Array",
+          "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/nhEMDKMB44g"
+        },
+        {
+          "id": "66e776528a15c1adcdf78c5d",
+          "title": "Find out how many times has an array been rotated",
+          "url": "https://takeuforward.org/plus/dsa/problems/find-out-how-many-times-the-array-is-rotated",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/jtSiWTPLwd0"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c61",
+          "title": "Single element in a Sorted Array",
+          "url": "https://leetcode.com/problems/single-element-in-a-sorted-array",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/AZOmHuHadxQ"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c65",
+          "title": "Find peak element",
+          "url": "https://leetcode.com/problems/find-peak-element",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/cXxmbemS6XM"
+        }
+      ]
+    },
+    {
+      "topic": "Step 4 : Binary Search [1D, 2D Arrays, Search Space]",
+      "subTopic": "Lec 2 : BS on Answers",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78c69",
+          "title": "Find square root of a number in log n",
+          "url": "https://takeuforward.org/plus/dsa/problems/find-square-root-of-a-number",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/Bsv3FPUX_BA"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c6d",
+          "title": "Find the Nth root of a number using binary search",
+          "url": "https://takeuforward.org/plus/dsa/problems/find-nth-root-of-a-number",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/rjEJeYCasHs"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c71",
+          "title": "Koko Eating Bananas",
+          "url": "https://leetcode.com/problems/koko-eating-bananas",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/qyfekrNni90"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c75",
+          "title": "Minimum days to make M bouquets",
+          "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/TXAuxeYBTdg"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c79",
+          "title": "Find the smallest Divisor",
+          "url": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/UvBKTVaG6U8"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c7d",
+          "title": "Capacity to Ship Packages within D Days",
+          "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/MG-Ac4TAvTY"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c81",
+          "title": "Kth Missing Positive Number",
+          "url": "https://leetcode.com/problems/kth-missing-positive-number",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/uZ0N_hZpyps"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c85",
+          "title": "Aggressive Cows",
+          "url": "https://www.spoj.com/problems/AGGRCOW/",
+          "platform": "spoj",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/R_Mfw4ew-Vo"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c89",
+          "title": "Book Allocation Problem",
+          "url": "https://takeuforward.org/plus/dsa/problems/book-allocation-problem",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/Z0hwjftStI4"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c8d",
+          "title": "Split array - Largest Sum",
+          "url": "https://leetcode.com/problems/split-array-largest-sum",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://www.youtube.com/watch?v=thUd_WJn6wk&list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF&index=20"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c91",
+          "title": "Painter's partition",
+          "url": "https://takeuforward.org/plus/dsa/problems/painters-partition",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=thUd_WJn6wk&list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF&index=20"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c95",
+          "title": "Minimize Max Distance to Gas Station",
+          "url": "https://leetcode.com/problems/minimize-max-distance-to-gas-station",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://www.youtube.com/watch?v=kMSBvlZ-_HA&list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF&index=21"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c99",
+          "title": "Median of 2 sorted arrays",
+          "url": "https://leetcode.com/problems/median-of-two-sorted-arrays",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/C2rRzz-JDk8"
+        },
+        {
+          "id": "66e776538a15c1adcdf78c9d",
+          "title": "Kth element of 2 sorted arrays",
+          "url": "https://takeuforward.org/plus/dsa/problems/kth-element-of-2-sorted-arrays",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/D1oDwWCq50g"
+        }
+      ]
+    },
+    {
+      "topic": "Step 4 : Binary Search [1D, 2D Arrays, Search Space]",
+      "subTopic": "Lec 3 : BS on 2D Arrays",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78ca1",
+          "title": "Find the row with maximum number of 1's",
+          "url": "https://takeuforward.org/plus/dsa/problems/find-row-with-maximum-1's",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/SCz-1TtYxDI"
+        },
+        {
+          "id": "66e776538a15c1adcdf78ca5",
+          "title": "Search in a 2 D matrix",
+          "url": "https://leetcode.com/problems/search-a-2d-matrix",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/JXU4Akft7yk"
+        },
+        {
+          "id": "66e776538a15c1adcdf78ca9",
+          "title": "Search in a row and column wise sorted matrix",
+          "url": "https://leetcode.com/problems/search-a-2d-matrix-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/9ZbB397jU4k"
+        },
+        {
+          "id": "66e776538a15c1adcdf78cad",
+          "title": "Find Peak Element (2D Matrix)",
+          "url": "https://leetcode.com/problems/find-a-peak-element-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/nGGp5XBzC4g?si=WCop5C6Azj5gAELH"
+        },
+        {
+          "id": "66e776538a15c1adcdf78cb1",
+          "title": "Matrix Median",
+          "url": "https://takeuforward.org/plus/dsa/problems/matrix-median",
+          "platform": "tuf",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/Q9wXgdxJq48?si=ScI_0uzJh7yg8nrX"
+        }
+      ]
+    },
+    {
+      "topic": "Step 5 : Strings [Basic and Medium]",
+      "subTopic": "Lec 1 : Basic and Easy String Problems",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78cb5",
+          "title": "Remove outermost Paranthesis",
+          "url": "https://leetcode.com/problems/remove-outermost-parentheses",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78cb9",
+          "title": "Reverse words in a given string / Palindrome Check",
+          "url": "https://leetcode.com/problems/reverse-words-in-a-string",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78cbd",
+          "title": "Largest odd number in a string",
+          "url": "https://leetcode.com/problems/largest-odd-number-in-string",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78cc1",
+          "title": "Longest Common Prefix",
+          "url": "https://leetcode.com/problems/longest-common-prefix",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78cc5",
+          "title": "Isomorphic String",
+          "url": "https://leetcode.com/problems/isomorphic-strings",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78cc9",
+          "title": "check whether one string is a rotation of another",
+          "url": "https://leetcode.com/problems/rotate-string",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78ccd",
+          "title": "Check if two strings are anagram of each other",
+          "url": "https://leetcode.com/problems/valid-anagram",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 5 : Strings [Basic and Medium]",
+      "subTopic": "Lec 2 : Medium String Problems",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78cd1",
+          "title": "Sort Characters by frequency",
+          "url": "https://leetcode.com/problems/sort-characters-by-frequency",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78cd5",
+          "title": "Maximum Nesting Depth of Paranthesis",
+          "url": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78cd9",
+          "title": "Roman Number to Integer and vice versa",
+          "url": "https://leetcode.com/problems/roman-to-integer",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78cdd",
+          "title": "Implement Atoi",
+          "url": "https://leetcode.com/problems/string-to-integer-atoi",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78ce1",
+          "title": "Count Number of Substrings",
+          "url": "https://leetcode.com/problems/subarrays-with-k-different-integers",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78ce5",
+          "title": "Longest Palindromic Substring[Do it without DP]",
+          "url": "https://leetcode.com/problems/longest-palindromic-substring",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78ce9",
+          "title": "Sum of Beauty of all substring",
+          "url": "https://leetcode.com/problems/sum-of-beauty-of-all-substrings",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78ced",
+          "title": "Reverse Every Word in A String",
+          "url": "https://leetcode.com/problems/reverse-words-in-a-string",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 6 : Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+      "subTopic": "Lec 1 : Learn 1D LinkedList",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78cf1",
+          "title": "Introduction to LinkedList, learn about struct, and how is node represented",
+          "url": "https://takeuforward.org/linked-list/linked-list-introduction",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/Nq7ok-OyEpg?si=9PR1o8OPRWil7fRA"
+        },
+        {
+          "id": "66e776538a15c1adcdf78cf5",
+          "title": "Inserting a node in LinkedList",
+          "url": "https://takeuforward.org/plus/dsa/problems/insertion-at-the-head-of-ll",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/VaECK03Dz-g?si=vHSwdf9jhE05adKM&t=1934"
+        },
+        {
+          "id": "66e776538a15c1adcdf78cf9",
+          "title": "Deleting a node in LinkedList",
+          "url": "https://leetcode.com/problems/delete-node-in-a-linked-list",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/VaECK03Dz-g?si=CRaBHbOo2bHFbOT5"
+        },
+        {
+          "id": "66e776538a15c1adcdf78cfd",
+          "title": "Find the length of the linkedlist [learn traversal]",
+          "url": "https://takeuforward.org/plus/dsa/problems/find-the-length-of-the-linked-list",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/Nq7ok-OyEpg?si=xqQbukLfo2oZ6C6s&t=2240"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d01",
+          "title": "Search an element in the LL",
+          "url": "https://takeuforward.org/plus/dsa/problems/search-in-linked-list",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/Nq7ok-OyEpg?si=WNXcIaXZ_B6cNq0s&t=2524"
+        }
+      ]
+    },
+    {
+      "topic": "Step 6 : Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+      "subTopic": "Lec 2 : Learn Doubly LinkedList",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78d05",
+          "title": "Introduction to DLL, learn about struct, and how is node represented",
+          "url": "https://takeuforward.org/plus/dsa/problems/introduction-to-doubly-ll",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/0eKMU10uEDI?si=uDnoj_C5ghEpNLvP"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d09",
+          "title": "Insert a node in DLL",
+          "url": "https://takeuforward.org/plus/dsa/problems/insert-node-before-head-in-dll",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/0eKMU10uEDI?si=J5a0pQTosimcO_aA&t=2684"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d0d",
+          "title": "Delete a node in DLL",
+          "url": "https://takeuforward.org/plus/dsa/problems/delete-head-of-dll",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/0eKMU10uEDI?si=sE7jqrW46lfRHVLd&t=853"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d11",
+          "title": "Reverse a DLL",
+          "url": "https://takeuforward.org/plus/dsa/problems/reverse-a-doubly-linked-list",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/u3WUW2qe6ww?si=96Wwlju72IvmzkxE"
+        }
+      ]
+    },
+    {
+      "topic": "Step 6 : Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+      "subTopic": "Lec 3 : Medium Problems of LL",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78d15",
+          "title": "Middle of a LinkedList [TortoiseHare Method]",
+          "url": "https://leetcode.com/problems/middle-of-the-linked-list",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/7LjQ57RqgEc?si=ir_rRDio38rhamU_"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d19",
+          "title": "Reverse a LinkedList [Iterative]",
+          "url": "https://leetcode.com/problems/reverse-linked-list",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/D2vI2DNJGd8?si=RCaLSx01qR21IBdh"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d1d",
+          "title": "Reverse a LL [Recursive]",
+          "url": "https://leetcode.com/problems/reverse-linked-list",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/D2vI2DNJGd8?si=RCaLSx01qR21IBdh"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d21",
+          "title": "Detect a loop in LL",
+          "url": "https://leetcode.com/problems/linked-list-cycle",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/wiOo4DC5GGA?si=zagt6O6tFXc4_3cx"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d25",
+          "title": "Find the starting point in LL",
+          "url": "https://leetcode.com/problems/linked-list-cycle-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/2Kd0KKmmHFc?si=7UreDPRjRvapeVB0"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d29",
+          "title": "Length of Loop in LL",
+          "url": "https://takeuforward.org/plus/dsa/problems/length-of-loop-in-ll",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/I4g1qbkTPus?si=ONktpqewvx57T8pF"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d2d",
+          "title": "Check if LL is palindrome or not",
+          "url": "https://leetcode.com/problems/palindrome-linked-list",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/lRY_G-u_8jk?si=BpM8hRYvXSYyjl-G"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d31",
+          "title": "Segrregate odd and even nodes in LL",
+          "url": "https://leetcode.com/problems/odd-even-linked-list",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/qf6qp7GzD5Q?si=JozAyXUdT8EJMSCQ"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d35",
+          "title": "Remove Nth node from the back of the LL",
+          "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/3kMKYQ2wNIU?si=DtFDnPU7z9HMz_GM"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d39",
+          "title": "Delete the middle node of LL",
+          "url": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/ePpV-_pfOeI?si=Au9GsZkVO57j6SiN"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d3d",
+          "title": "Sort LL",
+          "url": "https://leetcode.com/problems/sort-list",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/8ocB7a_c-Cc?si=Gv-Y8q8-WyARoV35"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d41",
+          "title": "Sort a LL of 0's 1's and 2's by changing links",
+          "url": "https://takeuforward.org/plus/dsa/problems/sort-a-ll-of-0's-1's-and-2's",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/gRII7LhdJWc?si=l3qRC7w3NhY7OAqw"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d45",
+          "title": "Find the intersection point of Y LL",
+          "url": "https://leetcode.com/problems/intersection-of-two-linked-lists",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/0DYoPz2Tpt4?si=L-uJs5yXUxj4VJM2"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d49",
+          "title": "Add 1 to a number represented by LL",
+          "url": "https://takeuforward.org/plus/dsa/problems/add-one-to-a-number-represented-by-ll\\",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/aXQWhbvT3w0?si=uRgU9S4r5cVmnUy7"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d4d",
+          "title": "Add 2 numbers in LL",
+          "url": "https://leetcode.com/problems/add-two-numbers",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/XmRrGzR6udg?si=VYuZYUcaVCrZCgpA"
+        }
+      ]
+    },
+    {
+      "topic": "Step 6 : Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+      "subTopic": "Lec 4 : Medium Problems of DLL",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78d51",
+          "title": "Delete all occurrences of a key in DLL",
+          "url": "https://takeuforward.org/plus/dsa/problems/delete-all-occurrences-of-a-key-in-dll",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/Mh0NH_SD92k?si=tCYshBRi1upMqSVz"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d55",
+          "title": "Find pairs with given sum in DLL",
+          "url": "https://takeuforward.org/plus/dsa/problems/find-pairs-with-given-sum-in-doubly-linked-list",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/YitR4dQsddE?si=iZAC259hdngV_OxC"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d59",
+          "title": "Remove duplicates from sorted DLL",
+          "url": "https://takeuforward.org/plus/dsa/problems/remove-duplicated-from-sorted-dll",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/YJKVTnOJXSY?si=AsZoNUoewetsBjr0"
+        }
+      ]
+    },
+    {
+      "topic": "Step 6 : Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+      "subTopic": "Lec 5 : Hard Problems of LL",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78d5d",
+          "title": "Reverse LL in group of given size K",
+          "url": "https://leetcode.com/problems/reverse-nodes-in-k-group",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/lIar1skcQYI?si=_jFghHKX4eaK36a1"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d61",
+          "title": "Rotate a LL",
+          "url": "https://leetcode.com/problems/rotate-list",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/uT7YI7XbTY8?si=ZaChW3a68c_v54Is"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d65",
+          "title": "Flattening of LL",
+          "url": "https://takeuforward.org/plus/dsa/problems/flattening-of-ll",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/ykelywHJWLg?si=InMg9MmTHzY22NSR"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d69",
+          "title": "Clone a Linked List with random and next pointer",
+          "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/q570bKdrnlw?si=epZtpWvtNwuTf23o"
+        }
+      ]
+    },
+    {
+      "topic": "Step 7 : Recursion [PatternWise]",
+      "subTopic": "Lec 1 : Get a Strong Hold",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78d6d",
+          "title": "Recursive Implementation of atoi()",
+          "url": "https://leetcode.com/problems/string-to-integer-atoi",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78d71",
+          "title": "Pow(x, n)",
+          "url": "https://leetcode.com/problems/powx-n",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/l0YC3876qxg"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d75",
+          "title": "Count Good numbers",
+          "url": "https://leetcode.com/problems/count-good-numbers",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78d79",
+          "title": "Sort a stack using recursion",
+          "url": "https://takeuforward.org/plus/dsa/problems/sort-a-stack",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78d7d",
+          "title": "Reverse a stack using recursion",
+          "url": "https://takeuforward.org/plus/dsa/problems/reverse-a-stack",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 7 : Recursion [PatternWise]",
+      "subTopic": "Lec 2 : Subsequences Pattern",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78d82",
+          "title": "Generate all binary strings",
+          "url": "https://takeuforward.org/plus/dsa/problems/generate-binary-strings-without-consecutive-1s",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78d86",
+          "title": "Generate Paranthesis",
+          "url": "https://leetcode.com/problems/generate-parentheses",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78d8a",
+          "title": "Print all subsequences/Power Set",
+          "url": "https://leetcode.com/problems/subsets",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/b7AYbpM5YrE"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d8e",
+          "title": "Learn All Patterns of Subsequences (Theory)",
+          "url": "https://leetcode.com/problems/distinct-subsequences-ii",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://www.youtube.com/watch?v=eQCS_v3bw0Q&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=7"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d92",
+          "title": "Count all subsequences with sum K",
+          "url": "https://takeuforward.org/plus/dsa/problems/count-all-subsequences-with-sum-k",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78d96",
+          "title": "Check if there exists a subsequence with sum K",
+          "url": "https://takeuforward.org/plus/dsa/problems/check-if-there-exists-a-subsequence-with-sum-k",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78d9a",
+          "title": "Combination Sum",
+          "url": "https://leetcode.com/problems/combination-sum",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=OyZFFqQtu98&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=49"
+        },
+        {
+          "id": "66e776538a15c1adcdf78d9e",
+          "title": "Combination Sum-II",
+          "url": "https://leetcode.com/problems/combination-sum-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=G1fRTGRxXU8&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=50"
+        },
+        {
+          "id": "66e776538a15c1adcdf78da2",
+          "title": "Subset Sum-I",
+          "url": "https://takeuforward.org/plus/dsa/problems/subsets-i",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=rYkfBRtMJr8&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=52"
+        },
+        {
+          "id": "66e776538a15c1adcdf78da6",
+          "title": "Subset Sum-II",
+          "url": "https://leetcode.com/problems/subsets-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=RIn3gOkbhQE&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=53"
+        },
+        {
+          "id": "66e776538a15c1adcdf78daa",
+          "title": "Combination Sum - III",
+          "url": "https://leetcode.com/problems/combination-sum-iii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78dae",
+          "title": "Letter Combinations of a Phone number",
+          "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 7 : Recursion [PatternWise]",
+      "subTopic": "Lec 3 : Trying out all Combos / Hard",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78db2",
+          "title": "Palindrome Partitioning",
+          "url": "https://leetcode.com/problems/palindrome-partitioning",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=WBgsABoClE0&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=51"
+        },
+        {
+          "id": "66e776538a15c1adcdf78db6",
+          "title": "Word Search",
+          "url": "https://leetcode.com/problems/word-search",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78dba",
+          "title": "N Queen",
+          "url": "https://leetcode.com/problems/n-queens",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://www.youtube.com/watch?v=i05Ju7AftcM&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=57"
+        },
+        {
+          "id": "66e776538a15c1adcdf78dbe",
+          "title": "Rat in a Maze",
+          "url": "https://takeuforward.org/plus/dsa/problems/rat-in-a-maze",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=bLGZhJlt4y0&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=60"
+        },
+        {
+          "id": "66e776538a15c1adcdf78dc2",
+          "title": "Word Break",
+          "url": "https://leetcode.com/problems/word-break",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78dc6",
+          "title": "M Coloring Problem",
+          "url": "https://takeuforward.org/plus/dsa/problems/m-coloring-problem",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=wuVwUK25Rfc&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=59"
+        },
+        {
+          "id": "66e776538a15c1adcdf78dca",
+          "title": "Sudoko Solver",
+          "url": "https://leetcode.com/problems/sudoku-solver",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://www.youtube.com/watch?v=FWAIf_EVUKE&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=58"
+        },
+        {
+          "id": "66e776538a15c1adcdf78dce",
+          "title": "Expression Add Operators",
+          "url": "https://leetcode.com/problems/expression-add-operators",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 8 : Bit Manipulation [Concepts & Problems]",
+      "subTopic": "Lec 1 : Learn Bit Manipulation",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78dd2",
+          "title": "Introduction to Bit Manipulation [Theory]",
+          "url": "https://takeuforward.org/plus/dsa/problems/introduction-to-bits-and-tricks",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/qQd-ViW7bfk?si=QtdNaRhHmZb08Mr8"
+        },
+        {
+          "id": "66e776538a15c1adcdf78dd6",
+          "title": "Check if the i-th bit is set or not",
+          "url": "https://takeuforward.org/plus/dsa/problems/check-if-the-i-th-bit-is-set-or-not",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV"
+        },
+        {
+          "id": "66e776538a15c1adcdf78dda",
+          "title": "Check if a number is odd or not",
+          "url": "https://takeuforward.org/plus/dsa/problems/check-if-a-number-is-odd-or-not",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV"
+        },
+        {
+          "id": "66e776538a15c1adcdf78dde",
+          "title": "Check if a number is power of 2 or not",
+          "url": "https://leetcode.com/problems/power-of-two",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV"
+        },
+        {
+          "id": "66e776538a15c1adcdf78de2",
+          "title": "Count the number of set bits",
+          "url": "https://takeuforward.org/plus/dsa/problems/count-the-number-of-set-bits",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV"
+        },
+        {
+          "id": "66e776538a15c1adcdf78de6",
+          "title": "Set/Unset the rightmost unset bit",
+          "url": "https://www.hackerrank.com/challenges/maximizing-xor",
+          "platform": "hackerrank",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV"
+        },
+        {
+          "id": "66e776538a15c1adcdf78dea",
+          "title": "Swap two numbers",
+          "url": "https://takeuforward.org/plus/dsa/problems/swap-two-numbers",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV"
+        },
+        {
+          "id": "66e776538a15c1adcdf78dee",
+          "title": "Divide two integers without using multiplication, division and mod operator",
+          "url": "https://leetcode.com/problems/divide-two-integers",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/pBD4B1tzgVc?si=G9c5pEE-RrzeU6sz"
+        }
+      ]
+    },
+    {
+      "topic": "Step 8 : Bit Manipulation [Concepts & Problems]",
+      "subTopic": "Lec 2 : Interview Problems",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78df2",
+          "title": "Count number of bits to be flipped to convert A to B",
+          "url": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/OOdrmcfZXd8?si=rnkRVz1UiVBKWC69"
+        },
+        {
+          "id": "66e776538a15c1adcdf78df6",
+          "title": "Find the number that appears odd number of times",
+          "url": "https://leetcode.com/problems/single-number",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/sFBCAl8yBfE?si=fETk-BA0cvmF02rR"
+        },
+        {
+          "id": "66e776538a15c1adcdf78dfa",
+          "title": "Power Set",
+          "url": "https://leetcode.com/problems/subsets",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/LqKaUv1G3_I?si=UXU_T5OsHiokPRvP"
+        },
+        {
+          "id": "66e776538a15c1adcdf78dfe",
+          "title": "Find xor of numbers from L to R",
+          "url": "https://takeuforward.org/plus/dsa/problems/xor-of-numbers-in-a-given-range",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/WqGb7159h7Q?si=uGUEbNUUaIN_6Vvr"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e02",
+          "title": "Find the two numbers appearing odd number of times",
+          "url": "https://takeuforward.org/plus/dsa/problems/single-number---iii",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/UA5JnV1J2sI?si=VFBRJyb3boZvx_r1"
+        }
+      ]
+    },
+    {
+      "topic": "Step 8 : Bit Manipulation [Concepts & Problems]",
+      "subTopic": "Lec 3 : Advanced Maths",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78e06",
+          "title": "Print Prime Factors of a Number",
+          "url": "https://takeuforward.org/plus/dsa/problems/prime-factorisation-of-a-number",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/LT7XhVdeRyg?si=6HkjQokJRPTFai21"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e0a",
+          "title": "All Divisors of a Number",
+          "url": "https://takeuforward.org/plus/dsa/problems/divisors-of-a-number",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/Ae_Ag_saG9s?si=QQoDTW5DxyZ3Lfjg"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e0e",
+          "title": "Sieve of Eratosthenes",
+          "url": "https://leetcode.com/problems/count-primes",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/g5Fuxn_AvSk?si=fv6Q-Po7wrMW0a5n"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e12",
+          "title": "Find Prime Factorisation of a Number using Sieve",
+          "url": "https://takeuforward.org/plus/dsa/problems/prime-factorisation-of-a-number",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/glKWkmKFlMw?si=3k5K5oq3FvKVrWLB"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e16",
+          "title": "Power(n, x)",
+          "url": "https://leetcode.com/problems/powx-n",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/hFWckDXE-K8?si=lBoOx3qYcmGo_j5b"
+        }
+      ]
+    },
+    {
+      "topic": "Step 9 : Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+      "subTopic": "Lec 1 : Learning",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78e1a",
+          "title": "Implement Stack using Arrays",
+          "url": "https://takeuforward.org/plus/dsa/problems/implement-stack-using-arrays",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e1e",
+          "title": "Implement Queue using Arrays",
+          "url": "https://takeuforward.org/plus/dsa/problems/implement-queue-using-arrays",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e22",
+          "title": "Implement Stack using Queue",
+          "url": "https://leetcode.com/problems/implement-stack-using-queues",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e26",
+          "title": "Implement Queue using Stack",
+          "url": "https://leetcode.com/problems/implement-queue-using-stacks",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e2a",
+          "title": "Implement stack using Linkedlist",
+          "url": "https://takeuforward.org/plus/dsa/problems/implement-stack-using-linkedlist",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e2e",
+          "title": "Implement queue using Linkedlist",
+          "url": "https://takeuforward.org/plus/dsa/problems/implement-queue-using-linkedlist",
+          "platform": "tuf",
+          "difficulty": "Basic",
+          "video": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e32",
+          "title": "Check for balanced paranthesis",
+          "url": "https://leetcode.com/problems/valid-parentheses",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/xwjS0iZhw4I?si=UoyKpFn4Q3nf5h2R"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e36",
+          "title": "Implement Min Stack",
+          "url": "https://leetcode.com/problems/min-stack",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/NdDIaH91P0g?si=4_Jbsq5trFvfSdUY"
+        }
+      ]
+    },
+    {
+      "topic": "Step 9 : Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+      "subTopic": "Lec 2 : Prefix, Infix, PostFix Conversion Problems",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78e3a",
+          "title": "Infix to Postfix Conversion using Stack",
+          "url": "https://takeuforward.org/plus/dsa/problems/infix-to-postfix-conversion",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/4pIc9UBHJtk?si=ryeVvQWpCgwbTQrh"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e3e",
+          "title": "Prefix to Infix Conversion",
+          "url": "https://takeuforward.org/plus/dsa/problems/prefix-to-infix-conversion",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/4pIc9UBHJtk?si=ryeVvQWpCgwbTQrh"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e42",
+          "title": "Prefix to Postfix Conversion",
+          "url": "https://takeuforward.org/plus/dsa/problems/prefix-to-postfix-conversion",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/4pIc9UBHJtk?si=0pWtyDC1GhbiYP3P"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e46",
+          "title": "Postfix to Prefix Conversion",
+          "url": "https://takeuforward.org/plus/dsa/problems/postfix-to-prefix-conversion",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/4pIc9UBHJtk?si=0pWtyDC1GhbiYP3P"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e4a",
+          "title": "Postfix to Infix",
+          "url": "https://www.hackerrank.com/contests/ds-day-10/challenges/ques-14-d10/problem",
+          "platform": "hackerrank",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/4pIc9UBHJtk?si=0pWtyDC1GhbiYP3P"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e4e",
+          "title": "Convert Infix To Prefix Notation",
+          "url": "https://takeuforward.org/plus/dsa/problems/infix-to-postfix-conversion",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/4pIc9UBHJtk?si=0pWtyDC1GhbiYP3P"
+        }
+      ]
+    },
+    {
+      "topic": "Step 9 : Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+      "subTopic": "Lec 3 : Monotonic Stack/Queue Problems [VVV. Imp]",
+      "problems": [
+        {
+          "id": "66e776538a15c1adcdf78e52",
+          "title": "Next Greater Element",
+          "url": "https://leetcode.com/problems/next-greater-element-i",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/e7XQLtOQM3I?si=QdcHpTtx6gAHsext"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e56",
+          "title": "Next Greater Element 2",
+          "url": "https://leetcode.com/problems/next-greater-element-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/7PrncD7v9YQ?si=UkBc7eVy9HGlBpeW"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e5a",
+          "title": "Next Smaller Element",
+          "url": "https://www.interviewbit.com/problems/nearest-smaller-element",
+          "platform": "interviewbit",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78e5e",
+          "title": "Number of NGEs to the right",
+          "url": "https://takeuforward.org/plus/dsa/problems/number-of-greater-elements-to-the-right",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776538a15c1adcdf78e62",
+          "title": "Trapping Rainwater",
+          "url": "https://leetcode.com/problems/trapping-rain-water",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/1_5VuquLbXg?si=NFG6df318_6OtGvg"
+        },
+        {
+          "id": "66e776538a15c1adcdf78e66",
+          "title": "Sum of subarray minimum",
+          "url": "https://leetcode.com/problems/sum-of-subarray-minimums",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/v0e8p9JCgRc?si=XAU7ekECgS5nboRw"
+        },
+        {
+          "id": "66e776548a15c1adcdf78e6a",
+          "title": "Asteroid Collision",
+          "url": "https://leetcode.com/problems/asteroid-collision",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/_eYGqw_VDR4?si=YyxibcHq800RqgIQ"
+        },
+        {
+          "id": "66e776548a15c1adcdf78e6e",
+          "title": "Sum of subarray ranges",
+          "url": "https://leetcode.com/problems/sum-of-subarray-ranges",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/gIrMptNPf5M?si=Q_GHuBvzZVs27X_U"
+        },
+        {
+          "id": "66e776548a15c1adcdf78e72",
+          "title": "Remove k Digits",
+          "url": "https://leetcode.com/problems/remove-k-digits",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/jmbuRzYPGrg?si=WN387gwQ7aXWkUao"
+        },
+        {
+          "id": "66e776548a15c1adcdf78e76",
+          "title": "Largest rectangle in a histogram",
+          "url": "https://leetcode.com/problems/largest-rectangle-in-histogram",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/Bzat9vgD0fs?si=DiBlLejXcr6EJoyB"
+        },
+        {
+          "id": "66e776548a15c1adcdf78e7a",
+          "title": "Maximal Rectangles",
+          "url": "https://leetcode.com/problems/maximal-rectangle",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/ttVu6G7Ayik?si=RhyeKepNwjRUYp7A"
+        }
+      ]
+    },
+    {
+      "topic": "Step 9 : Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+      "subTopic": "Lec 4 : Implementation Problems",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78e7e",
+          "title": "Sliding Window maximum",
+          "url": "https://leetcode.com/problems/sliding-window-maximum",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/NwBvene4Imo?si=eU1PY-bcQfk5wdog"
+        },
+        {
+          "id": "66e776548a15c1adcdf78e82",
+          "title": "Stock span problem",
+          "url": "https://leetcode.com/problems/online-stock-span",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/eay-zoSRkVc?si=deNNe5i38BOAntha"
+        },
+        {
+          "id": "66e776548a15c1adcdf78e86",
+          "title": "The Celebrity Problem",
+          "url": "https://takeuforward.org/plus/dsa/problems/word-break",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/cEadsbTeze4?si=olXYfOs7l-SEn2zl"
+        },
+        {
+          "id": "66e776548a15c1adcdf78e8a",
+          "title": "LRU cache (IMPORTANT)",
+          "url": "https://leetcode.com/problems/lru-cache",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/z9bJUPxzFOw?si=IUo_d35rXBD0CBAF"
+        },
+        {
+          "id": "66e776548a15c1adcdf78e8e",
+          "title": "LFU cache",
+          "url": "https://leetcode.com/problems/lfu-cache",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://www.youtube.com/watch?v=0PSB9y8ehbk&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=79"
+        }
+      ]
+    },
+    {
+      "topic": "Step 10 : Sliding Window & Two Pointer Combined Problems",
+      "subTopic": "Lec 1 : Medium Problems",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78e92",
+          "title": "Longest Substring Without Repeating Characters",
+          "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/-zSxTJkcdAo?si=I2zfR-vlDMg0zU9z"
+        },
+        {
+          "id": "66e776548a15c1adcdf78e96",
+          "title": "Max Consecutive Ones III",
+          "url": "https://leetcode.com/problems/max-consecutive-ones-iii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/3E4JBHSLpYk?si=SoOW64pP6otEKxBw"
+        },
+        {
+          "id": "66e776548a15c1adcdf78e9a",
+          "title": "Fruit Into Baskets",
+          "url": "https://takeuforward.org/plus/dsa/problems/fruit-into-baskets",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/e3bs0uA1NhQ?si=gR8pO62u-nJeFAXk"
+        },
+        {
+          "id": "66e776548a15c1adcdf78e9e",
+          "title": "longest repeating character replacement",
+          "url": "https://leetcode.com/problems/longest-repeating-character-replacement",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/_eNhaDCr6P0?si=pBWcEjozF5poom0p"
+        },
+        {
+          "id": "66e776548a15c1adcdf78ea2",
+          "title": "Binary subarray with sum",
+          "url": "https://leetcode.com/problems/binary-subarrays-with-sum",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/XnMdNUkX6VM?si=Nyt8EveeLUg8lmty"
+        },
+        {
+          "id": "66e776548a15c1adcdf78ea6",
+          "title": "Count number of nice subarrays",
+          "url": "https://leetcode.com/problems/count-number-of-nice-subarrays",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/j_QOv9OT9Og?si=Oq5-5hyFkzVSOZpP"
+        },
+        {
+          "id": "66e776548a15c1adcdf78eaa",
+          "title": "Number of substring containing all three characters",
+          "url": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/xtqN4qlgr8s?si=kuaLHVOLXhh5Z2tW"
+        },
+        {
+          "id": "66e776548a15c1adcdf78eae",
+          "title": "Maximum point you can obtain from cards",
+          "url": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/pBWCOCS636U?si=-X64rY67noxvOwrG"
+        }
+      ]
+    },
+    {
+      "topic": "Step 10 : Sliding Window & Two Pointer Combined Problems",
+      "subTopic": "Lec 2 : Hard Problems",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78eb2",
+          "title": "Longest Substring with At Most K Distinct Characters",
+          "url": "https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/teM9ZsVRQyc?si=Kh0_u6aCkkBU3Q33"
+        },
+        {
+          "id": "66e776548a15c1adcdf78eb6",
+          "title": "Subarray with k different integers",
+          "url": "https://leetcode.com/problems/subarrays-with-k-different-integers",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/7wYGbV_LsX4?si=KWa48RgLDCvdNqRb"
+        },
+        {
+          "id": "66e776548a15c1adcdf78eba",
+          "title": "Minimum Window Substring",
+          "url": "https://leetcode.com/problems/minimum-window-substring",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/WJaij9ffOIY?si=-xnsWIH84zWU0ICd"
+        },
+        {
+          "id": "66e776548a15c1adcdf78ebe",
+          "title": "Minimum Window Subsequence",
+          "url": "https://leetcode.com/problems/minimum-window-subsequence",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 11 : Heaps [Learning, Medium, Hard Problems]",
+      "subTopic": "Lec 1 : Learning",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78ec2",
+          "title": "Introduction to Priority Queues using Binary Heaps",
+          "url": "https://takeuforward.org/data-structure/introduction-to-priority-queues-using-binary-heaps",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78ec6",
+          "title": "Min Heap and Max Heap Implementation",
+          "url": "https://takeuforward.org/plus/dsa/problems/implement-min-heap",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78eca",
+          "title": "Check if an array represents a min-heap or not",
+          "url": "https://takeuforward.org/plus/dsa/problems/check-if-an-array-represents-a-min-heap-",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78ece",
+          "title": "Convert min Heap to max Heap",
+          "url": "https://takeuforward.org/plus/dsa/problems/convert-min-heap-to-max-heap",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 11 : Heaps [Learning, Medium, Hard Problems]",
+      "subTopic": "Lec 2 : Medium Problems",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78ed2",
+          "title": "Kth largest element in an array [use priority queue]",
+          "url": "https://leetcode.com/problems/kth-largest-element-in-an-array",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78ed6",
+          "title": "Kth smallest element in an array [use priority queue]",
+          "url": "https://takeuforward.org/data-structure/kth-largest-smallest-element-in-an-array/",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78eda",
+          "title": "Sort K sorted array",
+          "url": "https://leetcode.com/problems/merge-k-sorted-lists",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78ede",
+          "title": "Merge M sorted Lists",
+          "url": "https://leetcode.com/problems/merge-k-sorted-lists",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78ee2",
+          "title": "Replace each array element by its corresponding rank",
+          "url": "https://takeuforward.org/data-structure/replace-elements-by-its-rank-in-the-array/",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78ee6",
+          "title": "Task Scheduler",
+          "url": "https://leetcode.com/problems/task-scheduler",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78eea",
+          "title": "Hands of Straights",
+          "url": "https://leetcode.com/problems/hand-of-straights",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 11 : Heaps [Learning, Medium, Hard Problems]",
+      "subTopic": "Lec 3 : Hard Problems",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78eee",
+          "title": "Design twitter",
+          "url": "https://leetcode.com/problems/design-twitter",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78ef2",
+          "title": "Connect `n` ropes with minimal cost",
+          "url": "https://takeuforward.org/plus/dsa/problems/minimum-cost-to-connect-sticks",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78ef6",
+          "title": "Kth largest element in a stream of running integers",
+          "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78efa",
+          "title": "Maximum Sum Combination",
+          "url": "https://www.interviewbit.com/problems/maximum-sum-combinations",
+          "platform": "interviewbit",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78efe",
+          "title": "Find Median from Data Stream",
+          "url": "https://leetcode.com/problems/find-median-from-data-stream",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78f02",
+          "title": "K most frequent elements",
+          "url": "https://leetcode.com/problems/top-k-frequent-elements",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 12 : Greedy Algorithms [Easy, Medium/Hard]",
+      "subTopic": "Lec 1 : Easy Problems",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78f06",
+          "title": "Assign Cookies",
+          "url": "https://leetcode.com/problems/assign-cookies",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/DIX2p7vb9co?si=GofAIDimue-Av0Fi"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f0a",
+          "title": "Fractional Knapsack Problem",
+          "url": "https://takeuforward.org/plus/dsa/problems/fractional-knapsack",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/1ibsQrnuEEg?si=8R2By3wpHo0zZVHE"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f0f",
+          "title": "Greedy algorithm to find minimum number of coins",
+          "url": "https://takeuforward.org/plus/dsa/problems/minimum-coins",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://www.youtube.com/watch?v=mVg9CfJvayM&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=48"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f13",
+          "title": "Lemonade Change",
+          "url": "https://leetcode.com/problems/lemonade-change",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/n_tmibEhO6Q?si=q1NW8MfPy0QU6fIl"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f17",
+          "title": "Valid Paranthesis Checker",
+          "url": "https://leetcode.com/problems/valid-parenthesis-string",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/cHT6sG_hUZI?si=XRHeyh7jOaLaTy3g"
+        }
+      ]
+    },
+    {
+      "topic": "Step 12 : Greedy Algorithms [Easy, Medium/Hard]",
+      "subTopic": "Lec 2 : Medium/Hard",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78f1b",
+          "title": "N meetings in one room",
+          "url": "https://takeuforward.org/plus/dsa/problems/n-meetings-in-one-room",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/mKfhTotEguk?si=2RELeq18mpmIIN3Q"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f1f",
+          "title": "Jump Game",
+          "url": "https://leetcode.com/problems/jump-game",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/tZAa_jJ3SwQ?si=voKd7n9VTLDRRNzJ"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f23",
+          "title": "Jump Game 2",
+          "url": "https://leetcode.com/problems/jump-game-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/7SBVnw7GSTk?si=9uUouBELh9K3m2jZ"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f27",
+          "title": "Minimum number of platforms required for a railway",
+          "url": "https://takeuforward.org/plus/dsa/problems/minimum-number-of-platforms-required-for-a-railway",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/AsGzwR_FWok?si=165acXU_dtqOHuo9"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f2b",
+          "title": "Job sequencing Problem",
+          "url": "https://takeuforward.org/plus/dsa/problems/job-sequencing-problem",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/QbwltemZbRg?si=wvcemJ5BLPlTRmkG"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f2f",
+          "title": "Candy",
+          "url": "https://leetcode.com/problems/candy",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/IIqVFvKE6RY?si=EjmuXZJNLQLUkEd7"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f33",
+          "title": "Program for Shortest Job First (or SJF) CPU Scheduling",
+          "url": "https://takeuforward.org/plus/dsa/problems/shortest-job-first",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/3-QbX1iDbXs?si=IH8QZUblr01F7UoQ"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f37",
+          "title": "Program for Least Recently Used (LRU) Page Replacement Algorithm",
+          "url": "https://takeuforward.org/plus/dsa/problems/lru-cache",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf78f3b",
+          "title": "Insert Interval",
+          "url": "https://leetcode.com/problems/insert-interval",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/xxRE-46OCC8?si=a7aPuIw16zDx2lAa"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f3f",
+          "title": "Merge Intervals",
+          "url": "https://leetcode.com/problems/merge-intervals",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=2JzRBPFYbKE&list=PLgUwDviBIf0rPG3Ictpu74YWBQ1CaBkm2&index=6"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f43",
+          "title": "Non-overlapping Intervals",
+          "url": "https://leetcode.com/problems/non-overlapping-intervals",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/HDHQ8lAWakY?si=JVtLqboGdpUTOVjf"
+        }
+      ]
+    },
+    {
+      "topic": "Step 13 : Binary Trees [Traversals, Medium and Hard Problems]",
+      "subTopic": "Lec 1 : Traversals",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78f47",
+          "title": "Introduction to Trees",
+          "url": "https://takeuforward.org/binary-tree/introduction-to-trees/",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/_ANrF3FJm7I"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f4b",
+          "title": "Binary Tree Representation in C++",
+          "url": "https://takeuforward.org/binary-tree/binary-tree-representation-in-c/",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/ctCpP0RFDFc"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f4f",
+          "title": "Binary Tree Representation in Java",
+          "url": "https://takeuforward.org/binary-tree/binary-tree-representation-in-java/",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/hyLyW7rP24I"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f53",
+          "title": "Binary Tree Traversals in Binary Tree",
+          "url": "https://takeuforward.org/binary-tree/binary-tree-traversal-inorder-preorder-postorder/",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/jmy0LaGET1I"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f57",
+          "title": "Preorder Traversal of Binary Tree",
+          "url": "https://leetcode.com/problems/binary-tree-preorder-traversal",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/RlUu72JrOCQ"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f5b",
+          "title": "Inorder Traversal of Binary Tree",
+          "url": "https://leetcode.com/problems/binary-tree-inorder-traversal",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/Z_NEgBgbRVI"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f5f",
+          "title": "Post-order Traversal of Binary Tree",
+          "url": "https://leetcode.com/problems/binary-tree-postorder-traversal",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/COQOU6klsBg"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f63",
+          "title": "Level order Traversal / Level order traversal in spiral form",
+          "url": "https://leetcode.com/problems/binary-tree-level-order-traversal",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/EoAsWbO7sqg"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f67",
+          "title": "Iterative Preorder Traversal of Binary Tree",
+          "url": "https://leetcode.com/problems/binary-tree-preorder-traversal",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/Bfqd8BsPVuw"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f6b",
+          "title": "Iterative Inorder Traversal of Binary Tree",
+          "url": "https://leetcode.com/problems/binary-tree-inorder-traversal",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/lxTGsVXjwvM"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f6f",
+          "title": "Post-order Traversal of Binary Tree using 2 stack",
+          "url": "https://leetcode.com/problems/binary-tree-postorder-traversal",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/2YBhNLodD8Q"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f73",
+          "title": "Post-order Traversal of Binary Tree using 1 stack",
+          "url": "https://leetcode.com/problems/binary-tree-postorder-traversal",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/NzIGLLwZBS8"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f77",
+          "title": "Preorder, Inorder, and Postorder Traversal in one Traversal",
+          "url": "https://takeuforward.org/plus/dsa/problems/pre,-post,-inorder-in-one-traversal",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/ySp2epYvgTE"
+        }
+      ]
+    },
+    {
+      "topic": "Step 13 : Binary Trees [Traversals, Medium and Hard Problems]",
+      "subTopic": "Lec 2 : Medium Problems",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78f7b",
+          "title": "Height of a Binary Tree",
+          "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/eD3tmO66aBA"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f7f",
+          "title": "Check if the Binary tree is height-balanced or not",
+          "url": "https://leetcode.com/problems/balanced-binary-tree",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/Yt50Jfbd8Po"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f83",
+          "title": "Diameter of Binary Tree",
+          "url": "https://leetcode.com/problems/diameter-of-binary-tree",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/Rezetez59Nk"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f87",
+          "title": "Maximum path sum",
+          "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/WszrfSwMz58"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f8b",
+          "title": "Check if two trees are identical or not",
+          "url": "https://leetcode.com/problems/same-tree",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/BhuvF_-PWS0"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f8f",
+          "title": "Zig Zag Traversal of Binary Tree",
+          "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/3OXWEdlIGl4"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f93",
+          "title": "Boundary Traversal of Binary Tree",
+          "url": "https://leetcode.com/problems/boundary-of-binary-tree",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/0ca1nvR0be4"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f97",
+          "title": "Vertical Order Traversal of Binary Tree",
+          "url": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/q_a6lpbKJdw"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f9b",
+          "title": "Top View of Binary Tree",
+          "url": "https://takeuforward.org/plus/dsa/problems/top-view-of-bt",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/Et9OCDNvJ78"
+        },
+        {
+          "id": "66e776548a15c1adcdf78f9f",
+          "title": "Bottom View of Binary Tree",
+          "url": "https://takeuforward.org/plus/dsa/problems/bottom-view-of-bt",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/0FtVY6I4pB8"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fa3",
+          "title": "Right/Left View of Binary Tree",
+          "url": "https://leetcode.com/problems/binary-tree-right-side-view",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/KV4mRzTjlAk"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fa7",
+          "title": "Symmetric Binary Tree",
+          "url": "https://leetcode.com/problems/symmetric-tree",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/nKggiEpBE"
+        }
+      ]
+    },
+    {
+      "topic": "Step 13 : Binary Trees [Traversals, Medium and Hard Problems]",
+      "subTopic": "Lec 3: Hard Problems",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78fab",
+          "title": "Root to Node Path in Binary Tree",
+          "url": "https://takeuforward.org/plus/dsa/problems/print-root-to-note-path-in-bt",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/fmflMqVOC7k"
+        },
+        {
+          "id": "66e776548a15c1adcdf78faf",
+          "title": "LCA in Binary Tree",
+          "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/_-QHfMDde90"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fb3",
+          "title": "Maximum width of a Binary Tree",
+          "url": "https://leetcode.com/problems/maximum-width-of-binary-tree",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/ZbybYvcVLks"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fb7",
+          "title": "Check for Children Sum Property",
+          "url": "https://takeuforward.org/plus/dsa/problems/children-sum-property-in-binary-tree",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/fnmisPM6cVo"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fbb",
+          "title": "Print all the Nodes at a distance of K in a Binary Tree",
+          "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/i9ORlEy6EsI"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fbf",
+          "title": "Minimum time taken to BURN the Binary Tree from a Node",
+          "url": "https://takeuforward.org/plus/dsa/problems/minimum-time-taken-to-burn-the-bt-from-a-given-node",
+          "platform": "tuf",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/2r5wLmQfD6g"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fc3",
+          "title": "Count total Nodes in a COMPLETE Binary Tree",
+          "url": "https://leetcode.com/problems/count-complete-tree-nodes",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/u-yWemKGWO0"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fc7",
+          "title": "Requirements needed to construct a Unique Binary Tree | Theory",
+          "url": "https://takeuforward.org/plus/dsa/problems/requirements-needed-to-construct-a-unique-bt",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/9GMECGQgWrQ"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fcb",
+          "title": "Construct Binary Tree from inorder and preorder",
+          "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/aZNaLrVebKQ"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fcf",
+          "title": "Construct the Binary Tree from Postorder and Inorder Traversal",
+          "url": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/LgLRTaEMRVc"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fd3",
+          "title": "Serialize and deserialize Binary Tree",
+          "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/-YbXySKJsX8"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fd7",
+          "title": "Morris Preorder Traversal of a Binary Tree",
+          "url": "https://leetcode.com/problems/binary-tree-inorder-traversal",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/80Zug6D1_r4"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fdb",
+          "title": "Morris Inorder Traversal of a Binary Tree",
+          "url": "https://leetcode.com/problems/binary-tree-inorder-traversal",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/80Zug6D1_r4"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fdf",
+          "title": "Flatten Binary Tree to LinkedList",
+          "url": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/sWf7k1x9XR4"
+        }
+      ]
+    },
+    {
+      "topic": "Step 14 : Binary Search Trees [Concept and Problems]",
+      "subTopic": "Lec 1 : Concepts",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78fe3",
+          "title": "Introduction to Binary Search Tree",
+          "url": "https://takeuforward.org/binary-search-tree/introduction-to-binary-search-trees/",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/p7-9UvDQZ3w"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fe7",
+          "title": "Search in a Binary Search Tree",
+          "url": "https://leetcode.com/problems/search-in-a-binary-search-tree",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/KcNt6v_56cc"
+        },
+        {
+          "id": "66e776548a15c1adcdf78feb",
+          "title": "Find Min/Max in BST",
+          "url": "https://www.hackerrank.com/contests/17cs1102/challenges/9a-implement-binary-search-tree",
+          "platform": "hackerrank",
+          "difficulty": "Basic",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 14 : Binary Search Trees [Concept and Problems]",
+      "subTopic": "Lec 2 : Practice Problems",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf78fef",
+          "title": "Ceil in a Binary Search Tree",
+          "url": "https://takeuforward.org/plus/dsa/problems/floor-and-ceil-in-a-bst",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/KSsk8AhdOZA"
+        },
+        {
+          "id": "66e776548a15c1adcdf78ff3",
+          "title": "Floor in a Binary Search Tree",
+          "url": "https://takeuforward.org/plus/dsa/problems/floor-and-ceil-in-a-bst",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/xm_W1ub-K-w"
+        },
+        {
+          "id": "66e776548a15c1adcdf78ff7",
+          "title": "Insert a given Node in Binary Search Tree",
+          "url": "https://leetcode.com/problems/insert-into-a-binary-search-tree",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/FiFiNvM29ps"
+        },
+        {
+          "id": "66e776548a15c1adcdf78ffb",
+          "title": "Delete a Node in Binary Search Tree",
+          "url": "https://leetcode.com/problems/delete-node-in-a-bst",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/kouxiP_H5WE"
+        },
+        {
+          "id": "66e776548a15c1adcdf78fff",
+          "title": "Find K-th smallest/largest element in BST",
+          "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/9TJYWh0adfk"
+        },
+        {
+          "id": "66e776548a15c1adcdf79003",
+          "title": "Check if a tree is a BST or BT",
+          "url": "https://leetcode.com/problems/validate-binary-search-tree",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/f-sj7I5oXEI"
+        },
+        {
+          "id": "66e776548a15c1adcdf79007",
+          "title": "LCA in Binary Search Tree",
+          "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/cX_kPV_foZc"
+        },
+        {
+          "id": "66e776548a15c1adcdf7900b",
+          "title": "Construct a BST from a preorder traversal",
+          "url": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/UmJT3j26t1I"
+        },
+        {
+          "id": "66e776548a15c1adcdf7900f",
+          "title": "Inorder Successor/Predecessor in BST",
+          "url": "https://leetcode.com/problems/inorder-successor-in-bst",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/SXKAD2svfmI"
+        },
+        {
+          "id": "66e776548a15c1adcdf79013",
+          "title": "Merge 2 BST's",
+          "url": "https://leetcode.com/problems/binary-search-tree-iterator",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/D2jMcmxU4bs"
+        },
+        {
+          "id": "66e776548a15c1adcdf79017",
+          "title": "Two Sum In BST | Check if there exists a pair with Sum K",
+          "url": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/ssL3sHwPeb4"
+        },
+        {
+          "id": "66e776548a15c1adcdf7901b",
+          "title": "Recover BST | Correct BST with two nodes swapped",
+          "url": "https://leetcode.com/problems/recover-binary-search-tree",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/ZWGW7FminDM"
+        },
+        {
+          "id": "66e776548a15c1adcdf7901f",
+          "title": "Largest BST in Binary Tree",
+          "url": "https://takeuforward.org/plus/dsa/problems/largest-bst-in-binary-tree",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/X0oXMdtUDwo"
+        }
+      ]
+    },
+    {
+      "topic": "Step 15 : Graphs [Concepts & Problems]",
+      "subTopic": "Lec 1 : Learning",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf79023",
+          "title": "Graph and Types",
+          "url": "https://takeuforward.org/graph/introduction-to-graph/",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/M3_pLsDdeuU"
+        },
+        {
+          "id": "66e776548a15c1adcdf79027",
+          "title": "Graph Representation | C++",
+          "url": "https://takeuforward.org/graph/graph-representation-in-c/",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/3oI-34aPMWM"
+        },
+        {
+          "id": "66e776548a15c1adcdf7902b",
+          "title": "Graph Representation | Java",
+          "url": "https://www.hackerrank.com/contests/vit-bhopal/challenges/adjacency-list-representation-1/problem",
+          "platform": "hackerrank",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/3oI-34aPMWM"
+        },
+        {
+          "id": "66e776548a15c1adcdf7902f",
+          "title": "Connected Components | Logic Explanation",
+          "url": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/lea-Wl_uWXY"
+        },
+        {
+          "id": "66e776548a15c1adcdf79033",
+          "title": "BFS",
+          "url": "https://takeuforward.org/plus/dsa/problems/traversal-techniques",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/-tgVpUgsQ5k"
+        },
+        {
+          "id": "66e776548a15c1adcdf79037",
+          "title": "DFS",
+          "url": "https://takeuforward.org/plus/dsa/problems/traversal-techniques",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/Qzf1a--rhp8"
+        }
+      ]
+    },
+    {
+      "topic": "Step 15 : Graphs [Concepts & Problems]",
+      "subTopic": "Lec 2 : Problems on BFS/DFS",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf7903b",
+          "title": "Number of provinces (leetcode)",
+          "url": "https://leetcode.com/problems/number-of-provinces",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/ACzkVtewUYA"
+        },
+        {
+          "id": "66e776548a15c1adcdf7903f",
+          "title": "Connected Components Problem in Matrix",
+          "url": "https://takeuforward.org/plus/dsa/problems/connected-components",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776548a15c1adcdf79043",
+          "title": "Rotten Oranges",
+          "url": "https://leetcode.com/problems/rotting-oranges",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=yf3oUhkvqA0"
+        },
+        {
+          "id": "66e776548a15c1adcdf79047",
+          "title": "Flood fill",
+          "url": "https://leetcode.com/problems/flood-fill",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/C-2_uSRli8o"
+        },
+        {
+          "id": "66e776548a15c1adcdf7904b",
+          "title": "Cycle Detection in unirected Graph (bfs)",
+          "url": "https://takeuforward.org/plus/dsa/problems/detect-a-cycle-in-an-undirected-graph",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/BPlrALf1LDU"
+        },
+        {
+          "id": "66e776548a15c1adcdf7904f",
+          "title": "Cycle Detection in undirected Graph (dfs)",
+          "url": "https://takeuforward.org/plus/dsa/problems/detect-a-cycle-in-an-undirected-graph",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/zQ3zgFypzX4"
+        },
+        {
+          "id": "66e776548a15c1adcdf79053",
+          "title": "0/1 Matrix (Bfs Problem)",
+          "url": "https://leetcode.com/problems/01-matrix",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/edXdVwkYHF8"
+        },
+        {
+          "id": "66e776548a15c1adcdf79057",
+          "title": "Surrounded Regions (dfs)",
+          "url": "https://leetcode.com/problems/surrounded-regions",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/BtdgAys4yMk"
+        },
+        {
+          "id": "66e776548a15c1adcdf7905b",
+          "title": "Number of Enclaves [flood fill implementation - multisource]",
+          "url": "https://leetcode.com/problems/number-of-enclaves",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/rxKcepXQgU4"
+        },
+        {
+          "id": "66e776548a15c1adcdf7905f",
+          "title": "Word ladder - 1",
+          "url": "https://leetcode.com/problems/word-ladder",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/tRPda0rcf8E"
+        },
+        {
+          "id": "66e776548a15c1adcdf79063",
+          "title": "Word ladder - 2",
+          "url": "https://leetcode.com/problems/word-ladder-ii",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/tRPda0rcf8E"
+        },
+        {
+          "id": "66e776548a15c1adcdf79067",
+          "title": "Number of Distinct Islands [dfs multisource]",
+          "url": "https://leetcode.com/problems/number-of-distinct-islands-ii",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/muncqlKJrH0"
+        },
+        {
+          "id": "66e776548a15c1adcdf7906b",
+          "title": "Bipartite Graph (DFS)",
+          "url": "https://leetcode.com/problems/is-graph-bipartite",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/KG5YFfR0j8A"
+        },
+        {
+          "id": "66e776548a15c1adcdf7906f",
+          "title": "Cycle Detection in Directed Graph (DFS)",
+          "url": "https://leetcode.com/problems/course-schedule-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/9twcmtQj4DU"
+        }
+      ]
+    },
+    {
+      "topic": "Step 15 : Graphs [Concepts & Problems]",
+      "subTopic": "Lec 3 : Topo Sort and Problems",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf79073",
+          "title": "Topo Sort",
+          "url": "https://takeuforward.org/plus/dsa/problems/topological-sort-or-kahns-algorithm",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/5lZ0iJMrUMk"
+        },
+        {
+          "id": "66e776548a15c1adcdf79077",
+          "title": "Kahn's Algorithm",
+          "url": "https://takeuforward.org/plus/dsa/problems/topological-sort-or-kahns-algorithm",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/73sneFXuTEg"
+        },
+        {
+          "id": "66e776548a15c1adcdf7907b",
+          "title": "Cycle Detection in Directed Graph (BFS)",
+          "url": "https://takeuforward.org/plus/dsa/problems/detect-a-cycle-in-a-directed-graph",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/iTBaI90lpDQ"
+        },
+        {
+          "id": "66e776548a15c1adcdf7907f",
+          "title": "Course Schedule - I",
+          "url": "https://leetcode.com/problems/course-schedule",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/WAOfKpxYHR8"
+        },
+        {
+          "id": "66e776548a15c1adcdf79083",
+          "title": "Course Schedule - II",
+          "url": "https://leetcode.com/problems/course-schedule-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/WAOfKpxYHR8"
+        },
+        {
+          "id": "66e776548a15c1adcdf79087",
+          "title": "Find eventual safe states",
+          "url": "https://leetcode.com/problems/find-eventual-safe-states",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/2gtg3VsDGyc"
+        },
+        {
+          "id": "66e776548a15c1adcdf7908b",
+          "title": "Alien dictionary",
+          "url": "https://leetcode.com/problems/alien-dictionary",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/U3N_je7tWAs"
+        }
+      ]
+    },
+    {
+      "topic": "Step 15 : Graphs [Concepts & Problems]",
+      "subTopic": "Lec 4 : Shortest Path Algorithms and Problems",
+      "problems": [
+        {
+          "id": "66e776548a15c1adcdf7908f",
+          "title": "Shortest Path in UG with unit weights",
+          "url": "https://takeuforward.org/plus/dsa/problems/shortest-path-in-undirected-graph-with-unit-weights",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=C4gxoTaI71U&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=28"
+        },
+        {
+          "id": "66e776548a15c1adcdf79093",
+          "title": "Shortest Path in DAG",
+          "url": "https://takeuforward.org/plus/dsa/problems/shortest-path-in-dag",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=ZUFQfFaU-8U&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=27"
+        },
+        {
+          "id": "66e776548a15c1adcdf79097",
+          "title": "Djisktra's Algorithm",
+          "url": "https://takeuforward.org/plus/dsa/problems/dijkstra's-algorithm",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=rp1SMw7HSO8&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=35"
+        },
+        {
+          "id": "66e776548a15c1adcdf7909b",
+          "title": "Why priority Queue is used in Djisktra's Algorithm",
+          "url": "https://takeuforward.org/plus/dsa/problems/dijkstra's-algorithm",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=rp1SMw7HSO8&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=35"
+        },
+        {
+          "id": "66e776548a15c1adcdf7909f",
+          "title": "Shortest path in a binary maze",
+          "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=U5Mw4eyUmw4&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=36"
+        },
+        {
+          "id": "66e776558a15c1adcdf790a3",
+          "title": "Path with minimum effort",
+          "url": "https://leetcode.com/problems/path-with-minimum-effort",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/0ytpZyiZFhA"
+        },
+        {
+          "id": "66e776558a15c1adcdf790a7",
+          "title": "Cheapest flights within k stops",
+          "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/9XybHVqTHcQ"
+        },
+        {
+          "id": "66e776558a15c1adcdf790ab",
+          "title": "Network Delay time",
+          "url": "https://leetcode.com/problems/network-delay-time",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776558a15c1adcdf790af",
+          "title": "Number of ways to arrive at destination",
+          "url": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/_-0mx0SmYxA"
+        },
+        {
+          "id": "66e776558a15c1adcdf790b3",
+          "title": "Minimum steps to reach end from start by performing multiplication and mod operations with array elements",
+          "url": "https://takeuforward.org/plus/dsa/problems/minimum-multiplications-to-reach-end",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=_BvEJ3VIDWw&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=39"
+        },
+        {
+          "id": "66e776558a15c1adcdf790b7",
+          "title": "Bellman Ford Algorithm",
+          "url": "https://takeuforward.org/plus/dsa/problems/bellman-ford-algorithm",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/0vVofAhAYjc"
+        },
+        {
+          "id": "66e776558a15c1adcdf790bb",
+          "title": "Floyd Warshal Algorithm",
+          "url": "https://takeuforward.org/plus/dsa/problems/floyd-warshall-algorithm",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/YbY8cVwWAvw"
+        },
+        {
+          "id": "66e776558a15c1adcdf790bf",
+          "title": "Find the city with the smallest number of neighbors in a threshold distance",
+          "url": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/9XybHVqTHcQ"
+        }
+      ]
+    },
+    {
+      "topic": "Step 15 : Graphs [Concepts & Problems]",
+      "subTopic": "Lec 5 : MinimumSpanningTree/Disjoint Set and Problems",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf790c3",
+          "title": "Minimum Spanning Tree",
+          "url": "https://takeuforward.org/plus/dsa/problems/find-the-mst-weight",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/ZSPjZuZWCME"
+        },
+        {
+          "id": "66e776558a15c1adcdf790c7",
+          "title": "Prim's Algorithm",
+          "url": "https://takeuforward.org/plus/dsa/problems/find-the-mst-weight",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/mJcZjjKzeqk"
+        },
+        {
+          "id": "66e776558a15c1adcdf790cb",
+          "title": "Disjoint Set [Union by Rank]",
+          "url": "https://takeuforward.org/plus/dsa/problems/disjoint-set-",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/aBxjDBC4M1U"
+        },
+        {
+          "id": "66e776558a15c1adcdf790cf",
+          "title": "Disjoint Set [Union by Size]",
+          "url": "https://takeuforward.org/plus/dsa/problems/disjoint-set-",
+          "platform": "tuf",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/aBxjDBC4M1U"
+        },
+        {
+          "id": "66e776558a15c1adcdf790d3",
+          "title": "Kruskal's Algorithm",
+          "url": "https://takeuforward.org/plus/dsa/problems/find-the-mst-weight",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/DMnDM_sxVig"
+        },
+        {
+          "id": "66e776558a15c1adcdf790d7",
+          "title": "Number of operations to make network connected",
+          "url": "https://leetcode.com/problems/number-of-operations-to-make-network-connected",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/FYrl7iz9_ZU"
+        },
+        {
+          "id": "66e776558a15c1adcdf790db",
+          "title": "Most stones removed with same rows or columns",
+          "url": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/OwMNX8SPavM"
+        },
+        {
+          "id": "66e776558a15c1adcdf790df",
+          "title": "Accounts merge",
+          "url": "https://leetcode.com/problems/accounts-merge",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/FMwpt_aQOGw"
+        },
+        {
+          "id": "66e776558a15c1adcdf790e3",
+          "title": "Number of island II",
+          "url": "https://leetcode.com/problems/number-of-islands-ii",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/Rn6B-Q4SNyA"
+        },
+        {
+          "id": "66e776558a15c1adcdf790e7",
+          "title": "Making a Large Island",
+          "url": "https://leetcode.com/problems/making-a-large-island",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/lgiz0Oup6gM"
+        },
+        {
+          "id": "66e776558a15c1adcdf790eb",
+          "title": "Swim in rising water",
+          "url": "https://leetcode.com/problems/swim-in-rising-water",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "topic": "Step 15 : Graphs [Concepts & Problems]",
+      "subTopic": "Lec 6 : Other Algorithms",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf790ef",
+          "title": "Bridges in Graph",
+          "url": "https://leetcode.com/problems/critical-connections-in-a-network",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/qrAub5z8FeA"
+        },
+        {
+          "id": "66e776558a15c1adcdf790f3",
+          "title": "Articulation Point",
+          "url": "https://takeuforward.org/plus/dsa/problems/articulation-point-in-graph",
+          "platform": "tuf",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/j1QDfU21iZk"
+        },
+        {
+          "id": "66e776558a15c1adcdf790f7",
+          "title": "Kosaraju's Algorithm",
+          "url": "https://takeuforward.org/plus/dsa/problems/kosaraju's-algorithm",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/R6uoSjZ2imo"
+        }
+      ]
+    },
+    {
+      "topic": "Step 16 : Dynamic Programming [Patterns and Problems]",
+      "subTopic": "Lec 1 : Introduction to DP",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf790fb",
+          "title": "Dynamic Programming Introduction",
+          "url": "https://takeuforward.org/plus/dsa/problems/introduction-to-dp",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/tyB0ztf0DNY"
+        }
+      ]
+    },
+    {
+      "topic": "Step 16 : Dynamic Programming [Patterns and Problems]",
+      "subTopic": "Lec 2 : 1D DP",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf790ff",
+          "title": "Climbing Stars",
+          "url": "https://leetcode.com/problems/climbing-stairs",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/mLfjzJsN8us"
+        },
+        {
+          "id": "66e776558a15c1adcdf79103",
+          "title": "Frog Jump(DP-3)",
+          "url": "https://takeuforward.org/plus/dsa/problems/frog-jump",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=EgG3jsGoPvQ"
+        },
+        {
+          "id": "66e776558a15c1adcdf79107",
+          "title": "Frog Jump with k distances(DP-4)",
+          "url": "https://takeuforward.org/plus/dsa/problems/frog-jump-with-k-distances",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=Kmh3rhyEtB8"
+        },
+        {
+          "id": "66e776558a15c1adcdf7910b",
+          "title": "Maximum sum of non-adjacent elements (DP 5)",
+          "url": "https://leetcode.com/problems/house-robber",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=GrMBfJNk_NY"
+        },
+        {
+          "id": "66e776558a15c1adcdf7910f",
+          "title": "House Robber (DP 6)",
+          "url": "https://leetcode.com/problems/house-robber-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=3WaxQMELSkw"
+        }
+      ]
+    },
+    {
+      "topic": "Step 16 : Dynamic Programming [Patterns and Problems]",
+      "subTopic": "Lec 3 : 2D/3D DP and DP on Grids",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf79113",
+          "title": "Ninja's Training (DP 7)",
+          "url": "https://takeuforward.org/plus/dsa/problems/ninja's-training",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=AE39gJYuRog"
+        },
+        {
+          "id": "66e776558a15c1adcdf79117",
+          "title": "Grid Unique Paths : DP on Grids (DP8)",
+          "url": "https://leetcode.com/problems/unique-paths",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=sdE0A2Oxofw"
+        },
+        {
+          "id": "66e776558a15c1adcdf7911b",
+          "title": "Grid Unique Paths 2 (DP 9)",
+          "url": "https://leetcode.com/problems/unique-paths-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=TmhpgXScLyY"
+        },
+        {
+          "id": "66e776558a15c1adcdf7911f",
+          "title": "Minimum path sum in Grid (DP 10)",
+          "url": "https://leetcode.com/problems/minimum-path-sum",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=_rgTlyky1uQ"
+        },
+        {
+          "id": "66e776558a15c1adcdf79123",
+          "title": "Minimum path sum in Triangular Grid (DP 11)",
+          "url": "https://leetcode.com/problems/triangle",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=SrP-PiLSYC0"
+        },
+        {
+          "id": "66e776558a15c1adcdf79127",
+          "title": "Minimum/Maximum Falling Path Sum (DP-12)",
+          "url": "https://leetcode.com/problems/minimum-falling-path-sum",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=N_aJ5qQbYA0"
+        },
+        {
+          "id": "66e776558a15c1adcdf7912b",
+          "title": "3-d DP : Ninja and his friends (DP-13)",
+          "url": "https://takeuforward.org/plus/dsa/problems/ninja-and-his-friends",
+          "platform": "tuf",
+          "difficulty": "Hard",
+          "video": "https://www.youtube.com/watch?v=QGfn7JeXK54"
+        }
+      ]
+    },
+    {
+      "topic": "Step 16 : Dynamic Programming [Patterns and Problems]",
+      "subTopic": "Lec 4 : DP on Subsequences",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf7912f",
+          "title": "Subset sum equal to target (DP- 14)",
+          "url": "https://takeuforward.org/plus/dsa/problems/check-if-there-exists-a-subsequence-with-sum-k",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=fWX9xDmIzRI"
+        },
+        {
+          "id": "66e776558a15c1adcdf79133",
+          "title": "Partition Equal Subset Sum (DP- 15)",
+          "url": "https://leetcode.com/problems/partition-equal-subset-sum",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=7win3dcgo3k"
+        },
+        {
+          "id": "66e776558a15c1adcdf79137",
+          "title": "Partition Set Into 2 Subsets With Min Absolute Sum Diff (DP- 16)",
+          "url": "https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://www.youtube.com/watch?v=GS_OqZb2CWc"
+        },
+        {
+          "id": "66e776558a15c1adcdf7913b",
+          "title": "Count Subsets with Sum K (DP - 17)",
+          "url": "https://takeuforward.org/plus/dsa/problems/count-all-subsequences-with-sum-k",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=ZHyb-A2Mte4"
+        },
+        {
+          "id": "66e776558a15c1adcdf7913f",
+          "title": "Count Partitions with Given Difference (DP - 18)",
+          "url": "https://takeuforward.org/plus/dsa/problems/count-partitions-with-given-difference",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=zoilQD1kYSg"
+        },
+        {
+          "id": "66e776558a15c1adcdf79143",
+          "title": "Assign Cookies",
+          "url": "https://leetcode.com/problems/assign-cookies",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/DIX2p7vb9co?si=6G7JzMZ2TSP_LWSG"
+        },
+        {
+          "id": "66e776558a15c1adcdf79147",
+          "title": "Minimum Coins (DP - 20)",
+          "url": "https://leetcode.com/problems/coin-change",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=myPeWb3Y68A"
+        },
+        {
+          "id": "66e776558a15c1adcdf7914b",
+          "title": "Target Sum (DP - 21)",
+          "url": "https://leetcode.com/problems/target-sum",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=b3GD8263-PQ"
+        },
+        {
+          "id": "66e776558a15c1adcdf7914f",
+          "title": "Coin Change 2 (DP - 22)",
+          "url": "https://leetcode.com/problems/coin-change-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=HgyouUi11zk"
+        },
+        {
+          "id": "66e776558a15c1adcdf79153",
+          "title": "Unbounded Knapsack (DP - 23)",
+          "url": "https://takeuforward.org/plus/dsa/problems/unbounded-knapsack",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/OgvOZ6OrJoY"
+        },
+        {
+          "id": "66e776558a15c1adcdf79157",
+          "title": "Rod Cutting Problem | (DP - 24)",
+          "url": "https://takeuforward.org/plus/dsa/problems/minimum-cost-to-connect-sticks",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/mO8XpGoJwuo"
+        }
+      ]
+    },
+    {
+      "topic": "Step 16 : Dynamic Programming [Patterns and Problems]",
+      "subTopic": "Lec 5 : DP on Strings",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf7915b",
+          "title": "Longest Common Subsequence | (DP - 25)",
+          "url": "https://leetcode.com/problems/longest-common-subsequence",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/NPZn9jBrX8U"
+        },
+        {
+          "id": "66e776558a15c1adcdf7915f",
+          "title": "Print Longest Common Subsequence | (DP - 26)",
+          "url": "https://takeuforward.org/plus/dsa/problems/longest-common-subsequence",
+          "platform": "tuf",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/-zI4mrF2Pb4"
+        },
+        {
+          "id": "66e776558a15c1adcdf79163",
+          "title": "Longest Common Substring | (DP - 27)",
+          "url": "https://takeuforward.org/plus/dsa/problems/longest-common-substring",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/_wP9mWNPL5w"
+        },
+        {
+          "id": "66e776558a15c1adcdf79167",
+          "title": "Longest Palindromic Subsequence | (DP-28)",
+          "url": "https://leetcode.com/problems/longest-palindromic-subsequence",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/6i_T5kkfv4A"
+        },
+        {
+          "id": "66e776558a15c1adcdf7916b",
+          "title": "Minimum insertions to make string palindrome | DP-29",
+          "url": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://www.youtube.com/watch?v=xPBLEj41rFU"
+        },
+        {
+          "id": "66e776558a15c1adcdf7916f",
+          "title": "Minimum Insertions/Deletions to Convert String | (DP- 30)",
+          "url": "https://leetcode.com/problems/delete-operation-for-two-strings",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=yMnH0jrir0Q"
+        },
+        {
+          "id": "66e776558a15c1adcdf79173",
+          "title": "Shortest Common Supersequence | (DP - 31)",
+          "url": "https://leetcode.com/problems/shortest-common-supersequence",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/xElxAuBcvsU"
+        },
+        {
+          "id": "66e776558a15c1adcdf79177",
+          "title": "Distinct Subsequences| (DP-32)",
+          "url": "https://leetcode.com/problems/distinct-subsequences",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/nVG7eTiD2bY"
+        },
+        {
+          "id": "66e776558a15c1adcdf7917b",
+          "title": "Edit Distance | (DP-33)",
+          "url": "https://leetcode.com/problems/edit-distance",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/fJaKO8FbDdo"
+        },
+        {
+          "id": "66e776558a15c1adcdf7917f",
+          "title": "Wildcard Matching | (DP-34)",
+          "url": "https://leetcode.com/problems/wildcard-matching",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/ZmlQ3vgAOMo"
+        }
+      ]
+    },
+    {
+      "topic": "Step 16 : Dynamic Programming [Patterns and Problems]",
+      "subTopic": "Lec 6 : DP on Stocks",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf79183",
+          "title": "Best Time to Buy and Sell Stock |(DP-35)",
+          "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/excAOvwF_Wk"
+        },
+        {
+          "id": "66e776558a15c1adcdf79187",
+          "title": "Buy and Sell Stock - II|(DP-36)",
+          "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/nGJmxkUJQGs"
+        },
+        {
+          "id": "66e776558a15c1adcdf7918b",
+          "title": "Buy and Sell Stocks III|(DP-37)",
+          "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/-uQGzhYj8BQ"
+        },
+        {
+          "id": "66e776558a15c1adcdf7918f",
+          "title": "Buy and Stock Sell IV |(DP-38)",
+          "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/IV1dHbk5CDc"
+        },
+        {
+          "id": "66e776558a15c1adcdf79193",
+          "title": "Buy and Sell Stocks With Cooldown|(DP-39)",
+          "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/IGIe46xw3YY"
+        },
+        {
+          "id": "66e776558a15c1adcdf79197",
+          "title": "Buy and Sell Stocks With Transaction Fee|(DP-40)",
+          "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/k4eK-vEmnKg"
+        }
+      ]
+    },
+    {
+      "topic": "Step 16 : Dynamic Programming [Patterns and Problems]",
+      "subTopic": "Lec 7 : DP on LIS",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf7919b",
+          "title": "Longest Increasing Subsequence |(DP-41)",
+          "url": "https://leetcode.com/problems/longest-increasing-subsequence",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/ekcwMsSIzVc"
+        },
+        {
+          "id": "66e776558a15c1adcdf7919f",
+          "title": "Printing Longest Increasing Subsequence|(DP-42)",
+          "url": "https://takeuforward.org/plus/dsa/problems/print-longest-increasing-subsequence",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/IFfYfonAFGc"
+        },
+        {
+          "id": "66e776558a15c1adcdf791a3",
+          "title": "Longest Increasing Subsequence |(DP-43)",
+          "url": "https://takeuforward.org/plus/dsa/problems/longest-increasing-subsequence",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/on2hvxBXJH4"
+        },
+        {
+          "id": "66e776558a15c1adcdf791a7",
+          "title": "Largest Divisible Subset|(DP-44)",
+          "url": "https://leetcode.com/problems/largest-divisible-subset",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/gDuZwBW9VvM"
+        },
+        {
+          "id": "66e776558a15c1adcdf791ab",
+          "title": "Longest String Chain|(DP-45)",
+          "url": "https://leetcode.com/problems/longest-string-chain",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/YY8iBaYcc4g"
+        },
+        {
+          "id": "66e776558a15c1adcdf791af",
+          "title": "Longest Bitonic Subsequence |(DP-46)",
+          "url": "https://takeuforward.org/plus/dsa/problems/longest-bitonic-subsequence",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/y4vN0WNdrlg"
+        },
+        {
+          "id": "66e776558a15c1adcdf791b3",
+          "title": "Number of Longest Increasing Subsequences|(DP-47)",
+          "url": "https://leetcode.com/problems/number-of-longest-increasing-subsequence",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/cKVl1TFdNXg"
+        }
+      ]
+    },
+    {
+      "topic": "Step 16 : Dynamic Programming [Patterns and Problems]",
+      "subTopic": "Lec 8 : MCM DP | Partition DP",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf791b7",
+          "title": "Matrix Chain Multiplication|(DP-48)",
+          "url": "https://takeuforward.org/plus/dsa/problems/matrix-chain-multiplication",
+          "platform": "tuf",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/vRVfmbCFW7Y"
+        },
+        {
+          "id": "66e776558a15c1adcdf791bb",
+          "title": "Matrix Chain Multiplication | Bottom-Up|(DP-49)",
+          "url": "https://takeuforward.org/plus/dsa/problems/matrix-chain-multiplication",
+          "platform": "tuf",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/pDCXsbAw5Cg"
+        },
+        {
+          "id": "66e776558a15c1adcdf791bf",
+          "title": "Minimum Cost to Cut the Stick|(DP-50)",
+          "url": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/xwomavsC86c"
+        },
+        {
+          "id": "66e776558a15c1adcdf791c3",
+          "title": "Burst Balloons|(DP-51)",
+          "url": "https://leetcode.com/problems/burst-balloons",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/Yz4LlDSlkns"
+        },
+        {
+          "id": "66e776558a15c1adcdf791c7",
+          "title": "Evaluate Boolean Expression to True|(DP-52)",
+          "url": "https://leetcode.com/problems/parsing-a-boolean-expression",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/MM7fXopgyjw"
+        },
+        {
+          "id": "66e776558a15c1adcdf791cb",
+          "title": "Palindrome Partitioning - II|(DP-53)",
+          "url": "https://leetcode.com/problems/palindrome-partitioning-ii",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/_H8V5hJUGd0"
+        },
+        {
+          "id": "66e776558a15c1adcdf791cf",
+          "title": "Partition Array for Maximum Sum|(DP-54)",
+          "url": "https://leetcode.com/problems/partition-array-for-maximum-sum",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/PhWWJmaKfMc"
+        }
+      ]
+    },
+    {
+      "topic": "Step 16 : Dynamic Programming [Patterns and Problems]",
+      "subTopic": "Lec 9 : DP on Squares",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf791d3",
+          "title": "Maximum Rectangle Area with all 1's|(DP-55)",
+          "url": "https://leetcode.com/problems/maximal-rectangle",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://youtu.be/tOylVCugy9k"
+        },
+        {
+          "id": "66e776558a15c1adcdf791d7",
+          "title": "Count Square Submatrices with All Ones|(DP-56)",
+          "url": "https://leetcode.com/problems/count-square-submatrices-with-all-ones",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://youtu.be/auS1fynpnjo"
+        }
+      ]
+    },
+    {
+      "topic": "Step 17 : Tries",
+      "subTopic": "Lec 1 : Theory",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf791db",
+          "title": "Implement TRIE | INSERT | SEARCH | STARTSWITH",
+          "url": "https://leetcode.com/problems/implement-trie-prefix-tree",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=dBGUmUQhjaM&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp"
+        }
+      ]
+    },
+    {
+      "topic": "Step 17 : Tries",
+      "subTopic": "Lec 2: Problems",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf791df",
+          "title": "Implement Trie - 2 (Prefix Tree)",
+          "url": "https://takeuforward.org/plus/dsa/problems/trie-implementation-and-advanced-operations",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776558a15c1adcdf791e3",
+          "title": "Longest String with All Prefixes",
+          "url": "https://takeuforward.org/plus/dsa/problems/longest-word-with-all-prefixes",
+          "platform": "tuf",
+          "difficulty": "Hard",
+          "video": "https://www.youtube.com/watch?v=AWnBa91lThI&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=3"
+        },
+        {
+          "id": "66e776558a15c1adcdf791e7",
+          "title": "Number of Distinct Substrings in a String",
+          "url": "https://takeuforward.org/plus/dsa/problems/number-of-distinct-substrings-in-a-string",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=RV0QeTyHZxo&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=4"
+        },
+        {
+          "id": "66e776558a15c1adcdf791eb",
+          "title": "Bit PreRequisites for TRIE Problems",
+          "url": "https://leetcode.com/problems/single-number",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": "https://youtu.be/5iyuU4hQFrw"
+        },
+        {
+          "id": "66e776558a15c1adcdf791ef",
+          "title": "Maximum XOR of two numbers in an array",
+          "url": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": "https://www.youtube.com/watch?v=EIhAwfHubE8&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=6"
+        },
+        {
+          "id": "66e776558a15c1adcdf791f3",
+          "title": "Maximum XOR With an Element From Array",
+          "url": "https://leetcode.com/problems/maximum-xor-with-an-element-from-array",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": "https://www.youtube.com/watch?v=Q8LhG9Pi5KM&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=7"
+        }
+      ]
+    },
+    {
+      "topic": "Step 18 : Strings",
+      "subTopic": "Lec 1 : Hard Problems",
+      "problems": [
+        {
+          "id": "66e776558a15c1adcdf791f7",
+          "title": "Minimum number of bracket reversals needed to make an expression balanced",
+          "url": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776558a15c1adcdf791fb",
+          "title": "Count and say",
+          "url": "https://leetcode.com/problems/count-and-say",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776558a15c1adcdf791ff",
+          "title": "Hashing In Strings | Theory",
+          "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776558a15c1adcdf79203",
+          "title": "Rabin Karp",
+          "url": "https://leetcode.com/problems/repeated-string-match",
+          "platform": "leetcode",
+          "difficulty": "Medium",
+          "video": ""
+        },
+        {
+          "id": "66e776558a15c1adcdf79207",
+          "title": "Z-Function",
+          "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776558a15c1adcdf7920b",
+          "title": "KMP algo / LPS(pi) array",
+          "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string",
+          "platform": "leetcode",
+          "difficulty": "Easy",
+          "video": ""
+        },
+        {
+          "id": "66e776558a15c1adcdf7920f",
+          "title": "Shortest Palindrome",
+          "url": "https://leetcode.com/problems/shortest-palindrome",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": ""
+        },
+        {
+          "id": "66e776558a15c1adcdf79213",
+          "title": "Longest happy prefix",
+          "url": "https://leetcode.com/problems/longest-happy-prefix",
+          "platform": "leetcode",
+          "difficulty": "Hard",
+          "video": ""
+        },
+        {
+          "id": "66e776558a15c1adcdf79217",
+          "title": "Count palindromic subsequence in given string",
+          "url": "https://takeuforward.org/plus/dsa/problems/count-palindromic-subsequences",
+          "platform": "tuf",
+          "difficulty": "Medium",
+          "video": ""
+        }
+      ]
+    }
+  ]
+}
