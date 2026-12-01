@@ -1,0 +1,49 @@
+{
+  "title": "DSA Notes (Striver A2Z)",
+  "tree": [
+    {
+      "type": "file",
+      "title": "Start Here",
+      "path": "00-start-here.md",
+      "mtime": 1796151913650
+    },
+    {
+      "type": "folder",
+      "title": "Basics",
+      "path": "01-basics",
+      "children": [
+        {
+          "type": "file",
+          "title": "Second Largest Element",
+          "path": "01-basics/second-largest.md",
+          "mtime": 1791964584137
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "title": "Arrays",
+      "path": "02-arrays",
+      "children": [
+        {
+          "type": "file",
+          "title": "Basics of Array",
+          "path": "02-arrays/basics-of-array.md",
+          "mtime": 1791967216775
+        },
+        {
+          "type": "file",
+          "title": "Largest Element in an Array",
+          "path": "02-arrays/largest-element-in-an-array.md",
+          "mtime": 1791967478235
+        },
+        {
+          "type": "file",
+          "title": "Two Sum",
+          "path": "02-arrays/two-sum.md",
+          "mtime": 1791970443286
+        }
+      ]
+    }
+  ]
+}
