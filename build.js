@@ -56,7 +56,7 @@ function scan(dir, rel = "") {
     const full = path.join(dir, e.name);
     if (e.isDirectory()) {
       folders.push({ type: "folder", title: pretty(e.name), path: r, children: scan(full, r + "/") });
-    } else if (e.isFile() && /\.md$/i.test(e.name)) {
+    } else if (e.isFile() && /\.md$/i.test(e.name) && !/\.en\.md$/i.test(e.name)) {
       const mtime = Math.floor(fs.statSync(full).mtimeMs);
       files.push({ type: "file", title: titleOf(full, r, mtime, pretty(e.name)), path: r, mtime });
     }

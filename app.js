@@ -13,10 +13,32 @@ let query = "";
 let done = store.get("done", {});
 let openState = store.get("open", {});
 let theme = store.get("theme", matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+let lang = store.get("lang", "hinglish");
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const hashFor = (p) => "#/" + encodeURI(p);
-const noteUrl = (p) => "notes/" + p.split("/").map(encodeURIComponent).join("/");
+const noteUrl = (p, l = lang) => {
+  const target = l === "english" ? p.replace(/\.md$/i, ".en.md") : p;
+  return "notes/" + target.split("/").map(encodeURIComponent).join("/");
+};
+
+function applyLang() {
+  const wrap = $("#lang-toggle");
+  if (!wrap) return;
+  wrap.querySelectorAll("button[data-lang]").forEach((b) => {
+    const on = b.dataset.lang === lang;
+    b.classList.toggle("active", on);
+    b.setAttribute("aria-pressed", String(on));
+  });
+}
+$("#lang-toggle").addEventListener("click", (e) => {
+  const btn = e.target.closest("button[data-lang]");
+  if (!btn || btn.dataset.lang === lang) return;
+  lang = btn.dataset.lang;
+  store.set("lang", lang);
+  applyLang();
+  route({ keepScroll: true });
+});
 
 /* ---------- Theme ---------- */
 function applyTheme() {
@@ -81,7 +103,7 @@ function buildNav(nodes, depth, q) {
         const e = document.createElement("div");
         e.className = "nav-empty";
         e.style.setProperty("--d", depth);
-        e.textContent = "khaali folder";
+        e.textContent = "Empty folder";
         d.appendChild(e);
       }
       d.addEventListener("toggle", () => { if (!query) { openState[n.path] = d.open; store.set("open", openState); } });
@@ -99,7 +121,7 @@ function renderNav() {
   else {
     const p = document.createElement("p");
     p.className = "nav-none";
-    p.textContent = query ? "Kuch nahi mila." : "Abhi koi note nahi hai.";
+    p.textContent = query ? "No results found." : "No notes yet.";
     nav.appendChild(p);
   }
   const n = flat.filter((f) => done[f.path]).length;
@@ -129,7 +151,7 @@ function showEmpty() {
   $("#toc").hidden = true;
   $("#pager").innerHTML = "";
   $("#content").innerHTML =
-    "<h1>Abhi koi note nahi hai</h1><p><code>notes/</code> folder mein koi <code>.md</code> file banao aur <code>node build.js</code> chalao.</p>";
+    "<h1>No notes yet</h1><p>Add a <code>.md</code> file in <code>notes/</code> and run <code>node build.js</code>.</p>";
 }
 
 function openAncestors(p) {
@@ -144,6 +166,7 @@ async function route(opts = {}) {
   closeMenu();
   let file = decodeURI(location.hash.slice(2));
   $("#tracker-link").classList.toggle("active", file === "tracker");
+  $("#lang-toggle").hidden = file === "tracker";
   if (file === "tracker") {
     current = "tracker";
     renderNav();
@@ -164,12 +187,13 @@ async function route(opts = {}) {
 
   let md;
   try {
-    const res = await fetch(noteUrl(file), { cache: "no-store" });
+    let res = await fetch(noteUrl(file, lang), { cache: "no-store" });
+    if (!res.ok && lang === "english") res = await fetch(noteUrl(file, "hinglish"), { cache: "no-store" });
     if (!res.ok) throw new Error(res.status);
     md = await res.text();
   } catch {
     $("#toc").hidden = true;
-    $("#content").innerHTML = `<h1>Note nahi mila</h1><p><code>notes/${esc(file)}</code> maujood nahi hai. Sidebar se koi aur note chuno.</p>`;
+    $("#content").innerHTML = `<h1>Note not found</h1><p><code>notes/${esc(file)}</code> does not exist. Choose another note from the sidebar.</p>`;
     return renderPager(idx);
   }
 
@@ -243,7 +267,7 @@ async function enhance(root) {
   });
 
   /* callouts: > [!NOTE] / [!TIP] / [!WARNING] / [!DANGER] */
-  const labels = { note: "Note", tip: "Tip", warning: "Dhyaan do", danger: "Galti mat karna" };
+  const labels = { note: "Note", tip: "Tip", warning: "Warning", danger: "Be Careful" };
   root.querySelectorAll("blockquote").forEach((bq) => {
     const p = bq.querySelector("p");
     const m = p && p.innerHTML.match(/^\s*\[!(NOTE|TIP|WARNING|DANGER)\]\s*(<br>)?\s*/i);
@@ -340,7 +364,7 @@ async function renderTracker(opts = {}) {
       if (!r.ok) throw new Error(r.status);
       sheetCache = await r.json();
     } catch {
-      el.innerHTML = "<h1>Sheet load nahi hui</h1><p><code>sheet.json</code> nahi mili.</p>";
+      el.innerHTML = "<h1>Could not load sheet</h1><p><code>sheet.json</code> was not found.</p>";
       return;
     }
   }
@@ -450,7 +474,7 @@ async function renderTracker(opts = {}) {
       </details>`;
   }
 
-  if (!shownSteps) html += `<p class="nav-none">Koi problem match nahi hui.</p>`;
+  if (!shownSteps) html += `<p class="nav-none">No matching problems.</p>`;
 
   const y = window.scrollY;
   el.innerHTML = html;
@@ -498,11 +522,12 @@ async function renderTracker(opts = {}) {
 /* ---------- Start ---------- */
 (async function init() {
   applyTheme();
+  applyLang();
   try { await loadTree(); }
   catch {
     $("#content").innerHTML =
-      "<h1>Notes load nahi hue</h1>" +
-      "<p><code>notes/index.json</code> nahi mili. Terminal mein <code>node build.js</code> chalao, aur local preview ke liye <code>npm start</code> use karo.</p>";
+      "<h1>Could not load notes</h1>" +
+      "<p><code>notes/index.json</code> was not found. Run <code>node build.js</code> in your terminal and use <code>npm start</code> for local preview.</p>";
     return;
   }
   startLive();

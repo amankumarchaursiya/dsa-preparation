@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en" translate="no">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="google" content="notranslate">
   <meta name="theme-color" content="#3a5bd9">
   <title>DSA Notes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +20,7 @@
       <button id="theme-btn" class="icon-btn" title="Dark / light mode" aria-label="Toggle theme">◐</button>
     </div>
     <a id="tracker-link" class="tracker-link" href="#/tracker">📊 A2Z Progress Tracker</a>
-    <input id="search" type="search" placeholder="Search karo  ( / )" autocomplete="off" aria-label="Search notes">
+    <input id="search" type="search" placeholder="Search notes  ( / )" autocomplete="off" aria-label="Search notes">
     <div class="side-row">
       <span id="progress-text"></span>
     </div>
@@ -30,12 +31,16 @@
 
   <main>
     <header id="topbar">
-      <button id="menu-btn" class="icon-btn" aria-label="Sidebar kholo / band karo">☰</button>
+      <button id="menu-btn" class="icon-btn" aria-label="Toggle sidebar">☰</button>
       <span id="crumb"></span>
+      <div id="lang-toggle" class="lang-toggle" role="group" aria-label="Note language">
+        <button type="button" data-lang="hinglish">Hinglish</button>
+        <button type="button" data-lang="english">English</button>
+      </div>
     </header>
     <div id="layout">
       <article id="content"><p>Loading…</p></article>
-      <aside id="toc" hidden aria-label="Is page par"></aside>
+      <aside id="toc" hidden aria-label="On this page"></aside>
     </div>
     <footer id="pager"></footer>
   </main>
