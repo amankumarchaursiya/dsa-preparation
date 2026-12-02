@@ -2,46 +2,86 @@
   "title": "DSA Notes (Striver A2Z)",
   "tree": [
     {
-      "type": "file",
-      "title": "Start Here",
-      "path": "00-start-here.md",
-      "mtime": 1796151913650
-    },
-    {
       "type": "folder",
-      "title": "Basics",
-      "path": "01-basics",
+      "title": "Step 1 Learn The Basics",
+      "path": "01-step-1-learn-the-basics",
       "children": [
         {
-          "type": "file",
-          "title": "Second Largest Element",
-          "path": "01-basics/second-largest.md",
-          "mtime": 1791964584137
+          "type": "folder",
+          "title": "Lec 1 Things To Know",
+          "path": "01-step-1-learn-the-basics/01-lec-1-things-to-know",
+          "children": [
+            {
+              "type": "file",
+              "title": "C++ Basics (Step 1 · Lec 1)",
+              "path": "01-step-1-learn-the-basics/01-lec-1-things-to-know/cpp-basics.md",
+              "mtime": 1796207101394
+            },
+            {
+              "type": "file",
+              "title": "Time & Space Complexity (Step 1 · Lec 1)",
+              "path": "01-step-1-learn-the-basics/01-lec-1-things-to-know/time-and-space-complexity.md",
+              "mtime": 1796207159548
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "title": "Lec 2 Build Up Logical Thinking",
+          "path": "01-step-1-learn-the-basics/02-lec-2-build-up-logical-thinking",
+          "children": [
+            {
+              "type": "file",
+              "title": "Patterns — All 22 (Step 1 · Lec 2)",
+              "path": "01-step-1-learn-the-basics/02-lec-2-build-up-logical-thinking/patterns.md",
+              "mtime": 1796210300306
+            }
+          ]
         }
       ]
     },
     {
       "type": "folder",
-      "title": "Arrays",
-      "path": "02-arrays",
+      "title": "Step 3 Arrays",
+      "path": "03-step-3-arrays",
       "children": [
         {
-          "type": "file",
-          "title": "Basics of Array",
-          "path": "02-arrays/basics-of-array.md",
-          "mtime": 1791967216775
+          "type": "folder",
+          "title": "Lec 1 Easy",
+          "path": "03-step-3-arrays/01-lec-1-easy",
+          "children": [
+            {
+              "type": "file",
+              "title": "Basics of Array",
+              "path": "03-step-3-arrays/01-lec-1-easy/basics-of-array.md",
+              "mtime": 1791967216775
+            },
+            {
+              "type": "file",
+              "title": "Largest Element in an Array",
+              "path": "03-step-3-arrays/01-lec-1-easy/largest-element-in-an-array.md",
+              "mtime": 1791967478235
+            },
+            {
+              "type": "file",
+              "title": "Second Largest Element",
+              "path": "03-step-3-arrays/01-lec-1-easy/second-largest.md",
+              "mtime": 1791964584137
+            }
+          ]
         },
         {
-          "type": "file",
-          "title": "Largest Element in an Array",
-          "path": "02-arrays/largest-element-in-an-array.md",
-          "mtime": 1791967478235
-        },
-        {
-          "type": "file",
-          "title": "Two Sum",
-          "path": "02-arrays/two-sum.md",
-          "mtime": 1791970443286
+          "type": "folder",
+          "title": "Lec 2 Medium",
+          "path": "03-step-3-arrays/02-lec-2-medium",
+          "children": [
+            {
+              "type": "file",
+              "title": "Two Sum",
+              "path": "03-step-3-arrays/02-lec-2-medium/two-sum.md",
+              "mtime": 1791970443286
+            }
+          ]
         }
       ]
     }
